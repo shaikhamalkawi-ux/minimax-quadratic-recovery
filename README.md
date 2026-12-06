@@ -1,10 +1,10 @@
 # Minimax quadratic recovery — Neclos
 
-Research companion to **Exact Minimax Optimization under Consistency Constraints: Sharp Bounds for Balanced Quadratic Contrasts** (scientific baseline R121; EP7 journal-facing layout).
+Research companion to **Exact Minimax Optimization under Consistency Constraints: Sharp Bounds for Balanced Quadratic Contrasts**.
 
 ## Interactive demonstration
 
-Open `docs/index.html` in a browser. It is a self-contained static web application; it needs no server-side computation, account, database, external JavaScript library or user-data upload. For a hosted demonstration, deploy the `docs/` directory on GitHub Pages. The application includes a link to the [public repository](https://github.com/shaikhamalkawi-ux/minimax-quadratic-recovery) in both local and hosted use. For now, open or download the standalone HTML file from [`docs/index.html`](docs/index.html); a live site is not claimed until GitHub Pages deployment is verified.
+**[Launch the interactive web application](https://shaikhamalkawi-ux.github.io/minimax-quadratic-recovery/).** The HTML + JavaScript interface runs entirely in the browser, without server-side computation, an account, a database, external JavaScript libraries or user-data upload. Python is reserved for scientific reproduction and verification. The application links back to the [public repository](https://github.com/shaikhamalkawi-ux/minimax-quadratic-recovery). For offline use, download and open [`docs/index.html`](docs/index.html) in a browser.
 
 - **Consistency cost:** observations 0 and 50 in [0,100], tolerance 900 (squared reading units). Free, convex-average and single-state optimal radii are 703.125, 833.333… and 1250. The first two classes can meet the tolerance; the third cannot. The free midpoint is not a single compatible state.
 - **Minimum change:** observations 15 and 55 in [0,100], preferred missing pair (55,5), tolerance 1168.75. A minimum-change solution is (70,0), with squared change 250. The app illustrates the common-box, zero-robustness-reserve case of Proposition 3. Numerical boundary witnesses are approximate, not exact certificates.
