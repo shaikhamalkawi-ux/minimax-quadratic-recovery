@@ -1,0 +1,367 @@
+{
+  "source_archive_sha256": "5af0a1886cc49c95076349d30f49efc847d0c58c16248867d83ef409a2f2e791",
+  "original_native_run_sha256": "6f98382bff1866033809aff273812f281caadb75315b4a56c2f975751e32b572",
+  "scope": "sensor-level projection only; full-field/native logs remain in private original archives",
+  "members": [
+    {
+      "path": "inputs/native_N100/one_end_heating_res.csv",
+      "full_member_sha256": "3232ee1fcd3ee3905a436e8d32b0009b6c6e82354bf5b169f69a40b5a3f3f124",
+      "projected_sha256": "0173bf78acad601fe5461d2a4ad44df4e1af0e8ba899c5130bea3b27f2da0e23",
+      "original_rows": 102,
+      "retained_rows": 102,
+      "columns": [
+        "time",
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ],
+      "values": "original CSV strings, no rounding, no row selection"
+    },
+    {
+      "path": "inputs/native_N100/two_end_heating_res.csv",
+      "full_member_sha256": "636c356533ece13b00a613089038db827282b92bc30684e4d1cfedf81f66334e",
+      "projected_sha256": "087f86e55276886f6417b222d9c5a521af7153bfce56fd1e7990553673cc318b",
+      "original_rows": 102,
+      "retained_rows": 102,
+      "columns": [
+        "time",
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ],
+      "values": "original CSV strings, no rounding, no row selection"
+    },
+    {
+      "path": "inputs/native_N200/one_end_heating_res.csv",
+      "full_member_sha256": "41dd6a7e53db9dda203811c8146b4aefd970ffa4013460abde16b644313269f1",
+      "projected_sha256": "a1966d2bef8dddfb1834fa344a146bf2a3a13d14df6af2eb4d7b176c8c2c887a",
+      "original_rows": 102,
+      "retained_rows": 102,
+      "columns": [
+        "time",
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ],
+      "values": "original CSV strings, no rounding, no row selection"
+    },
+    {
+      "path": "inputs/native_N200/two_end_heating_res.csv",
+      "full_member_sha256": "9014aa943dd2ea35b059fbbac414148281cdece27397c0c6e377b2d5845ad2fe",
+      "projected_sha256": "2dee6a48b25be5d3f7ef05282b045dae3097ff922cd13523804fb46bdb10518d",
+      "original_rows": 102,
+      "retained_rows": 102,
+      "columns": [
+        "time",
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ],
+      "values": "original CSV strings, no rounding, no row selection"
+    },
+    {
+      "path": "inputs/native_N400/one_end_heating_res.csv",
+      "full_member_sha256": "effdcc833c672b184323b93a4f7f7647507bf0f874187c2051f8dab9c1f5ecf5",
+      "projected_sha256": "d1b0f73d35e27d23a60d627e9ba5155b2d9f9697a9c34142637e059f1dce6a90",
+      "original_rows": 102,
+      "retained_rows": 102,
+      "columns": [
+        "time",
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ],
+      "values": "original CSV strings, no rounding, no row selection"
+    },
+    {
+      "path": "inputs/native_N400/two_end_heating_res.csv",
+      "full_member_sha256": "c42838602b3ad7e69268d638ca1f7c3860492347ee7db36e7802ecde71a21eb0",
+      "projected_sha256": "25ad474821f8d08f373069e4400e4dad5d1e1b9f769644f8e75b59f16eae3946",
+      "original_rows": 102,
+      "retained_rows": 102,
+      "columns": [
+        "time",
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ],
+      "values": "original CSV strings, no rounding, no row selection"
+    },
+    {
+      "path": "inputs/native_N50/one_end_heating_res.csv",
+      "full_member_sha256": "898c3e95f56f87954b73e1f8eac43f773e92a4bb68a9e87d79ad73f8a37746bf",
+      "projected_sha256": "9cb4604e4d2a706a0e062b1c87acb4b3a142c912c8c018f1f15b95089039d218",
+      "original_rows": 102,
+      "retained_rows": 102,
+      "columns": [
+        "time",
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ],
+      "values": "original CSV strings, no rounding, no row selection"
+    },
+    {
+      "path": "inputs/native_N50/two_end_heating_res.csv",
+      "full_member_sha256": "bc2eed6567066cb86601e58dab7ef3e3104986abe991fa5643591ba2e93c44d9",
+      "projected_sha256": "ed0e09d6d5fb4be63858e4ebd9cb7e634ca3536759427e2ba4f9fdaff90b9bc9",
+      "original_rows": 102,
+      "retained_rows": 102,
+      "columns": [
+        "time",
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ],
+      "values": "original CSV strings, no rounding, no row selection"
+    },
+    {
+      "path": "inputs/native_N800/one_end_heating_res.csv",
+      "full_member_sha256": "edaa2eaddb5da9cc70f7787a9aea4cbe775fd24ebcd0f380492fe2e1333b9574",
+      "projected_sha256": "31472bafebb25ce3f4a00387a1be1cec0d02cb769dcb97e47ef224df636a2d0a",
+      "original_rows": 102,
+      "retained_rows": 102,
+      "columns": [
+        "time",
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ],
+      "values": "original CSV strings, no rounding, no row selection"
+    },
+    {
+      "path": "inputs/native_N800/two_end_heating_res.csv",
+      "full_member_sha256": "6ba310aae614c9de87334e259b4b88827048a56ad90bd568f7ed8c6335e1806c",
+      "projected_sha256": "55202a41963e401896baf2fc4ac895b1248ed10810514400fa1f0af927441dc2",
+      "original_rows": 102,
+      "retained_rows": 102,
+      "columns": [
+        "time",
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ],
+      "values": "original CSV strings, no rounding, no row selection"
+    },
+    {
+      "path": "inputs/native_temporal/maxstep_1e3/one_end_heating_res.csv",
+      "full_member_sha256": "d9b8338bd0fc2f2e80d97b6156788c49b1c33615d52286a32f118bb6a4e1f513",
+      "projected_sha256": "caee6aa9654a0ee08682714084ad04db5b4fef967883a5b415ba15a505206f91",
+      "original_rows": 102,
+      "retained_rows": 102,
+      "columns": [
+        "time",
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ],
+      "values": "original CSV strings, no rounding, no row selection"
+    },
+    {
+      "path": "inputs/native_temporal/maxstep_1e3/two_end_heating_res.csv",
+      "full_member_sha256": "05057d4e4fa6aca5f3e80e1f479437946ee095690ae4d95d0f01b38676c51c67",
+      "projected_sha256": "4596c3cd377b2a17273adff6ab031b5649074b750a5e67a0b067d49b890fa5e7",
+      "original_rows": 102,
+      "retained_rows": 102,
+      "columns": [
+        "time",
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ],
+      "values": "original CSV strings, no rounding, no row selection"
+    },
+    {
+      "path": "inputs/native_temporal/maxstep_2e3/one_end_heating_res.csv",
+      "full_member_sha256": "3232ee1fcd3ee3905a436e8d32b0009b6c6e82354bf5b169f69a40b5a3f3f124",
+      "projected_sha256": "0173bf78acad601fe5461d2a4ad44df4e1af0e8ba899c5130bea3b27f2da0e23",
+      "original_rows": 102,
+      "retained_rows": 102,
+      "columns": [
+        "time",
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ],
+      "values": "original CSV strings, no rounding, no row selection"
+    },
+    {
+      "path": "inputs/native_temporal/maxstep_2e3/two_end_heating_res.csv",
+      "full_member_sha256": "b2cec03e480f127cd9cea53db15c8ddc1fd484fefdbb4689f6dfdac0700b0b85",
+      "projected_sha256": "0b053f7bf792a4a68c612e480649d943e4d2841a443acaf26295e4b6cc7dd608",
+      "original_rows": 102,
+      "retained_rows": 102,
+      "columns": [
+        "time",
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ],
+      "values": "original CSV strings, no rounding, no row selection"
+    },
+    {
+      "path": "inputs/native_temporal/maxstep_5e4/one_end_heating_res.csv",
+      "full_member_sha256": "f938d7c607e68f12ae1b201b79c1e129f963a5b4acae86f27ba143c0791ba016",
+      "projected_sha256": "7dd3e753b529aec4068750c597cde2bf91b92bfd9150e09f9830e38b39d306ea",
+      "original_rows": 102,
+      "retained_rows": 102,
+      "columns": [
+        "time",
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ],
+      "values": "original CSV strings, no rounding, no row selection"
+    },
+    {
+      "path": "inputs/native_temporal/maxstep_5e4/two_end_heating_res.csv",
+      "full_member_sha256": "04c99811f663e4b75ec60102dc3c1aeb30fa4272dd53743827f968a4c6174ea7",
+      "projected_sha256": "c3206a5f3de8d10f17fe5d07cdb5d7cce283c0bea986af0dcaf8d4b73fd8134b",
+      "original_rows": 102,
+      "retained_rows": 102,
+      "columns": [
+        "time",
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ],
+      "values": "original CSV strings, no rounding, no row selection"
+    },
+    {
+      "path": "inputs/native_temporal/tol_1e10/one_end_heating_res.csv",
+      "full_member_sha256": "3232ee1fcd3ee3905a436e8d32b0009b6c6e82354bf5b169f69a40b5a3f3f124",
+      "projected_sha256": "0173bf78acad601fe5461d2a4ad44df4e1af0e8ba899c5130bea3b27f2da0e23",
+      "original_rows": 102,
+      "retained_rows": 102,
+      "columns": [
+        "time",
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ],
+      "values": "original CSV strings, no rounding, no row selection"
+    },
+    {
+      "path": "inputs/native_temporal/tol_1e10/two_end_heating_res.csv",
+      "full_member_sha256": "636c356533ece13b00a613089038db827282b92bc30684e4d1cfedf81f66334e",
+      "projected_sha256": "087f86e55276886f6417b222d9c5a521af7153bfce56fd1e7990553673cc318b",
+      "original_rows": 102,
+      "retained_rows": 102,
+      "columns": [
+        "time",
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ],
+      "values": "original CSV strings, no rounding, no row selection"
+    },
+    {
+      "path": "inputs/native_temporal/tol_1e12/one_end_heating_res.csv",
+      "full_member_sha256": "5f1647a202609c48799834bf17fdddf314c76c8868d2bb093e7e29b96383991e",
+      "projected_sha256": "fb3e200897abdc86c8c10f7a50562f221c379fb9c5e719d079f01ce433a18042",
+      "original_rows": 102,
+      "retained_rows": 102,
+      "columns": [
+        "time",
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ],
+      "values": "original CSV strings, no rounding, no row selection"
+    },
+    {
+      "path": "inputs/native_temporal/tol_1e12/two_end_heating_res.csv",
+      "full_member_sha256": "c8aae9b2e6cbc101a71b70b967604bd13b8c2e7bc2060d7d06b01be9b601bfa8",
+      "projected_sha256": "de269c9efaec714b9421577c28775a15ae29a02908210d599b1ecf223071cd86",
+      "original_rows": 102,
+      "retained_rows": 102,
+      "columns": [
+        "time",
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ],
+      "values": "original CSV strings, no rounding, no row selection"
+    },
+    {
+      "path": "inputs/native_temporal/tol_1e6/one_end_heating_res.csv",
+      "full_member_sha256": "42084fd2d386a76fee46971b88f79163d318fb06d83f7eef12139270a2a44afb",
+      "projected_sha256": "1aa02e8cf06e06d975594118c6e080ca976ff38a2df49e22cdc0df0cea97b92c",
+      "original_rows": 102,
+      "retained_rows": 102,
+      "columns": [
+        "time",
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ],
+      "values": "original CSV strings, no rounding, no row selection"
+    },
+    {
+      "path": "inputs/native_temporal/tol_1e6/two_end_heating_res.csv",
+      "full_member_sha256": "0f12f54c9638a6b79f9b8136b01508a1f274aaeeb77f385113077cb20c2dd820",
+      "projected_sha256": "1907b152667521c0da011bb7620ebbe5a1d16fb6d29a03c3fe9d7a8a7f4d2327",
+      "original_rows": 102,
+      "retained_rows": 102,
+      "columns": [
+        "time",
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ],
+      "values": "original CSV strings, no rounding, no row selection"
+    },
+    {
+      "path": "inputs/native_temporal/tol_1e8/one_end_heating_res.csv",
+      "full_member_sha256": "7098f10ce98d204c9ee1985c3788bbaced41c152eff79c58a55f76804ca4199f",
+      "projected_sha256": "d9af93664c3fb4aa55284fb1350b03f08bdf6f096d961e889bf914c40f67ecbf",
+      "original_rows": 102,
+      "retained_rows": 102,
+      "columns": [
+        "time",
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ],
+      "values": "original CSV strings, no rounding, no row selection"
+    },
+    {
+      "path": "inputs/native_temporal/tol_1e8/two_end_heating_res.csv",
+      "full_member_sha256": "37f9c02b41fed09f9dc7e350e269948f51d4c3e68faef0aaa03e6575c7f6b9e3",
+      "projected_sha256": "7f8a6f5d085c989554044dcb8ccd2a5aaf267a4423e34d047e9e2a97def56679",
+      "original_rows": 102,
+      "retained_rows": 102,
+      "columns": [
+        "time",
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ],
+      "values": "original CSV strings, no rounding, no row selection"
+    }
+  ]
+}

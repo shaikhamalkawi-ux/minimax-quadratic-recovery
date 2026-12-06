@@ -1,0 +1,173 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "configuration": "tol_1e6",
+      "scenario": "one_end_heating",
+      "requested_tolerance": 1e-06,
+      "effective_tolerance": 1e-06,
+      "requested_max_step": null,
+      "effective_max_step": null,
+      "native_steps_taken": 180,
+      "solver": "dassl",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "configuration": "tol_1e6",
+      "scenario": "two_end_heating",
+      "requested_tolerance": 1e-06,
+      "effective_tolerance": 1e-06,
+      "requested_max_step": null,
+      "effective_max_step": null,
+      "native_steps_taken": 194,
+      "solver": "dassl",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "configuration": "tol_1e8",
+      "scenario": "one_end_heating",
+      "requested_tolerance": 1e-08,
+      "effective_tolerance": 1e-08,
+      "requested_max_step": null,
+      "effective_max_step": null,
+      "native_steps_taken": 361,
+      "solver": "dassl",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "configuration": "tol_1e8",
+      "scenario": "two_end_heating",
+      "requested_tolerance": 1e-08,
+      "effective_tolerance": 1e-08,
+      "requested_max_step": null,
+      "effective_max_step": null,
+      "native_steps_taken": 404,
+      "solver": "dassl",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "configuration": "tol_1e10",
+      "scenario": "one_end_heating",
+      "requested_tolerance": 1e-10,
+      "effective_tolerance": 1e-10,
+      "requested_max_step": null,
+      "effective_max_step": null,
+      "native_steps_taken": 899,
+      "solver": "dassl",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "configuration": "tol_1e10",
+      "scenario": "two_end_heating",
+      "requested_tolerance": 1e-10,
+      "effective_tolerance": 1e-10,
+      "requested_max_step": null,
+      "effective_max_step": null,
+      "native_steps_taken": 826,
+      "solver": "dassl",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "configuration": "tol_1e12",
+      "scenario": "one_end_heating",
+      "requested_tolerance": 1e-12,
+      "effective_tolerance": 1e-12,
+      "requested_max_step": null,
+      "effective_max_step": null,
+      "native_steps_taken": 1566,
+      "solver": "dassl",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "configuration": "tol_1e12",
+      "scenario": "two_end_heating",
+      "requested_tolerance": 1e-12,
+      "effective_tolerance": 1e-12,
+      "requested_max_step": null,
+      "effective_max_step": null,
+      "native_steps_taken": 1654,
+      "solver": "dassl",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "configuration": "maxstep_2e3",
+      "scenario": "one_end_heating",
+      "requested_tolerance": 1e-10,
+      "effective_tolerance": 1e-10,
+      "requested_max_step": 0.002,
+      "effective_max_step": 0.002,
+      "native_steps_taken": 899,
+      "solver": "dassl",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "configuration": "maxstep_2e3",
+      "scenario": "two_end_heating",
+      "requested_tolerance": 1e-10,
+      "effective_tolerance": 1e-10,
+      "requested_max_step": 0.002,
+      "effective_max_step": 0.002,
+      "native_steps_taken": 838,
+      "solver": "dassl",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "configuration": "maxstep_1e3",
+      "scenario": "one_end_heating",
+      "requested_tolerance": 1e-10,
+      "effective_tolerance": 1e-10,
+      "requested_max_step": 0.001,
+      "effective_max_step": 0.001,
+      "native_steps_taken": 940,
+      "solver": "dassl",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "configuration": "maxstep_1e3",
+      "scenario": "two_end_heating",
+      "requested_tolerance": 1e-10,
+      "effective_tolerance": 1e-10,
+      "requested_max_step": 0.001,
+      "effective_max_step": 0.001,
+      "native_steps_taken": 886,
+      "solver": "dassl",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "configuration": "maxstep_5e4",
+      "scenario": "one_end_heating",
+      "requested_tolerance": 1e-10,
+      "effective_tolerance": 1e-10,
+      "requested_max_step": 0.0005,
+      "effective_max_step": 0.0005,
+      "native_steps_taken": 1086,
+      "solver": "dassl",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "configuration": "maxstep_5e4",
+      "scenario": "two_end_heating",
+      "requested_tolerance": 1e-10,
+      "effective_tolerance": 1e-10,
+      "requested_max_step": 0.0005,
+      "effective_max_step": 0.0005,
+      "native_steps_taken": 1006,
+      "solver": "dassl",
+      "exit_code": 0,
+      "passed": true
+    }
+  ]
+}

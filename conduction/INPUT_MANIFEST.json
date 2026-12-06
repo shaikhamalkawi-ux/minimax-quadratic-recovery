@@ -1,0 +1,192 @@
+[
+  {
+    "path": "inputs/audit/native_N800_recovery_summary.csv",
+    "sha256": "bfd3f9be14cc9ad16c64c9c412b86a72027d7cbb91df2cc958e30c210f7185c1",
+    "bytes": 839
+  },
+  {
+    "path": "inputs/audit/native_mesh_recomputed.csv",
+    "sha256": "6b1abe19cb302e3ca628b460d870cf4ed6531864f1d0de3cf0057a1a80fff155",
+    "bytes": 2042
+  },
+  {
+    "path": "inputs/audit/native_temporal_recomputed.csv",
+    "sha256": "22521a746d657ba91d08b720b9e4050b7125935a552b16fe72787cdbb8b9bc66",
+    "bytes": 3052
+  },
+  {
+    "path": "inputs/audit/runtime_settings_verification.json",
+    "sha256": "9540e22aa835864840940f4c4708fdc36ed8184a54c72c08bd657d3899e629e9",
+    "bytes": 4810
+  },
+  {
+    "path": "inputs/native_N100/one_end_heating_res.csv",
+    "sha256": "0173bf78acad601fe5461d2a4ad44df4e1af0e8ba899c5130bea3b27f2da0e23",
+    "bytes": 8681
+  },
+  {
+    "path": "inputs/native_N100/two_end_heating_res.csv",
+    "sha256": "087f86e55276886f6417b222d9c5a521af7153bfce56fd1e7990553673cc318b",
+    "bytes": 8553
+  },
+  {
+    "path": "inputs/native_N200/one_end_heating_res.csv",
+    "sha256": "a1966d2bef8dddfb1834fa344a146bf2a3a13d14df6af2eb4d7b176c8c2c887a",
+    "bytes": 8677
+  },
+  {
+    "path": "inputs/native_N200/two_end_heating_res.csv",
+    "sha256": "2dee6a48b25be5d3f7ef05282b045dae3097ff922cd13523804fb46bdb10518d",
+    "bytes": 8550
+  },
+  {
+    "path": "inputs/native_N400/one_end_heating_res.csv",
+    "sha256": "d1b0f73d35e27d23a60d627e9ba5155b2d9f9697a9c34142637e059f1dce6a90",
+    "bytes": 8684
+  },
+  {
+    "path": "inputs/native_N400/two_end_heating_res.csv",
+    "sha256": "25ad474821f8d08f373069e4400e4dad5d1e1b9f769644f8e75b59f16eae3946",
+    "bytes": 8541
+  },
+  {
+    "path": "inputs/native_N50/one_end_heating_res.csv",
+    "sha256": "9cb4604e4d2a706a0e062b1c87acb4b3a142c912c8c018f1f15b95089039d218",
+    "bytes": 8672
+  },
+  {
+    "path": "inputs/native_N50/two_end_heating_res.csv",
+    "sha256": "ed0e09d6d5fb4be63858e4ebd9cb7e634ca3536759427e2ba4f9fdaff90b9bc9",
+    "bytes": 8549
+  },
+  {
+    "path": "inputs/native_N800/one_end_heating_res.csv",
+    "sha256": "31472bafebb25ce3f4a00387a1be1cec0d02cb769dcb97e47ef224df636a2d0a",
+    "bytes": 8681
+  },
+  {
+    "path": "inputs/native_N800/two_end_heating_res.csv",
+    "sha256": "55202a41963e401896baf2fc4ac895b1248ed10810514400fa1f0af927441dc2",
+    "bytes": 8551
+  },
+  {
+    "path": "inputs/native_temporal/maxstep_1e3/one_end_heating_res.csv",
+    "sha256": "caee6aa9654a0ee08682714084ad04db5b4fef967883a5b415ba15a505206f91",
+    "bytes": 8677
+  },
+  {
+    "path": "inputs/native_temporal/maxstep_1e3/two_end_heating_res.csv",
+    "sha256": "4596c3cd377b2a17273adff6ab031b5649074b750a5e67a0b067d49b890fa5e7",
+    "bytes": 8552
+  },
+  {
+    "path": "inputs/native_temporal/maxstep_2e3/one_end_heating_res.csv",
+    "sha256": "0173bf78acad601fe5461d2a4ad44df4e1af0e8ba899c5130bea3b27f2da0e23",
+    "bytes": 8681
+  },
+  {
+    "path": "inputs/native_temporal/maxstep_2e3/two_end_heating_res.csv",
+    "sha256": "0b053f7bf792a4a68c612e480649d943e4d2841a443acaf26295e4b6cc7dd608",
+    "bytes": 8549
+  },
+  {
+    "path": "inputs/native_temporal/maxstep_5e4/one_end_heating_res.csv",
+    "sha256": "7dd3e753b529aec4068750c597cde2bf91b92bfd9150e09f9830e38b39d306ea",
+    "bytes": 8686
+  },
+  {
+    "path": "inputs/native_temporal/maxstep_5e4/two_end_heating_res.csv",
+    "sha256": "c3206a5f3de8d10f17fe5d07cdb5d7cce283c0bea986af0dcaf8d4b73fd8134b",
+    "bytes": 8548
+  },
+  {
+    "path": "inputs/native_temporal/tol_1e10/one_end_heating_res.csv",
+    "sha256": "0173bf78acad601fe5461d2a4ad44df4e1af0e8ba899c5130bea3b27f2da0e23",
+    "bytes": 8681
+  },
+  {
+    "path": "inputs/native_temporal/tol_1e10/two_end_heating_res.csv",
+    "sha256": "087f86e55276886f6417b222d9c5a521af7153bfce56fd1e7990553673cc318b",
+    "bytes": 8553
+  },
+  {
+    "path": "inputs/native_temporal/tol_1e12/one_end_heating_res.csv",
+    "sha256": "fb3e200897abdc86c8c10f7a50562f221c379fb9c5e719d079f01ce433a18042",
+    "bytes": 8683
+  },
+  {
+    "path": "inputs/native_temporal/tol_1e12/two_end_heating_res.csv",
+    "sha256": "de269c9efaec714b9421577c28775a15ae29a02908210d599b1ecf223071cd86",
+    "bytes": 8550
+  },
+  {
+    "path": "inputs/native_temporal/tol_1e6/one_end_heating_res.csv",
+    "sha256": "1aa02e8cf06e06d975594118c6e080ca976ff38a2df49e22cdc0df0cea97b92c",
+    "bytes": 8674
+  },
+  {
+    "path": "inputs/native_temporal/tol_1e6/two_end_heating_res.csv",
+    "sha256": "1907b152667521c0da011bb7620ebbe5a1d16fb6d29a03c3fe9d7a8a7f4d2327",
+    "bytes": 8529
+  },
+  {
+    "path": "inputs/native_temporal/tol_1e8/one_end_heating_res.csv",
+    "sha256": "d9af93664c3fb4aa55284fb1350b03f08bdf6f096d961e889bf914c40f67ecbf",
+    "bytes": 8675
+  },
+  {
+    "path": "inputs/native_temporal/tol_1e8/two_end_heating_res.csv",
+    "sha256": "7f8a6f5d085c989554044dcb8ccd2a5aaf267a4423e34d047e9e2a97def56679",
+    "bytes": 8547
+  },
+  {
+    "path": "inputs/python/SlabConduction.mo",
+    "sha256": "fe13830fe0f8f91d68d008b80b026e4f1c96f6a5c5ccc156d059378f6b19b122",
+    "bytes": 861
+  },
+  {
+    "path": "inputs/python/closed_form.py",
+    "sha256": "b1cb091cb02284237267319ada5f15fd5f256fd75c4a630f402d9a21309ea8ad",
+    "bytes": 5212
+  },
+  {
+    "path": "inputs/python/python_audit.json",
+    "sha256": "cfd214973b0b6c4314fdeb7b740a7c5479f2d443edda72d6d3598d274f2ee5be",
+    "bytes": 7995
+  },
+  {
+    "path": "inputs/python/python_cross_solver_reference_N100.csv",
+    "sha256": "6a975662b657205e442073f0545b564a6fbb215456e32803e15498b5d2a58c08",
+    "bytes": 20750
+  },
+  {
+    "path": "inputs/python/python_mesh_convergence.csv",
+    "sha256": "4b31658acf86d665642ae655f095c1ecb5286f9a7f4e8697886af9e59697ce8b",
+    "bytes": 878
+  },
+  {
+    "path": "inputs/python/python_sensor_trajectories.csv",
+    "sha256": "1b3fbafd52935f06a5fb0853c1d54c682768903c8720a194adfadf65e7898dc5",
+    "bytes": 36358
+  },
+  {
+    "path": "inputs/python/python_summary.csv",
+    "sha256": "d0cee25580df527e4c815f8405769367915938e31ec74d32ba88c58f7c892abd",
+    "bytes": 1782
+  },
+  {
+    "path": "inputs/python/requirements.txt",
+    "sha256": "815360a00e0e1d7a128cade3de11b66d3fe997cbd6e2c69f8081eb9bc8b88197",
+    "bytes": 46
+  },
+  {
+    "path": "inputs/python/run_benchmark.py",
+    "sha256": "427bfc01a9fc0dc978983b11340951a72df4d144f6e515121240b3e89722e8f6",
+    "bytes": 8991
+  },
+  {
+    "path": "inputs/python/run_openmodelica.mos",
+    "sha256": "b58ba4174b8cda48e9cce50866069e858419b84068f5055c75fde5db2dde0f59",
+    "bytes": 593
+  }
+]

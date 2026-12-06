@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "native_csv_projections": 24,
+  "retained_rows": 2448,
+  "numeric_string_parity": "all time/T1/T2/T3/T4 values and rows",
+  "maxima_replayed": 24,
+  "recovery_statistics_replayed": 32,
+  "figures": [
+    {
+      "figure": "conduction_sensor_trajectories",
+      "render_match": true,
+      "byte_match": true
+    },
+    {
+      "figure": "conduction_solver_convergence",
+      "render_match": true,
+      "byte_match": true
+    }
+  ],
+  "scope": "Archived sensor data and unchanged evaluator, not native rerun or field validation"
+}

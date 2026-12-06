@@ -1,0 +1,9 @@
+// Run from the package root; use a fresh working directory, keep all logs.
+loadFile("SlabConduction.mo");
+getErrorString();
+checkModel(SlabConduction);
+getErrorString();
+simulate(SlabConduction,startTime=0,stopTime=0.2,numberOfIntervals=100,tolerance=1e-10,method="dassl",outputFormat="csv",fileNamePrefix="one_end_heating",simflags="-override=rightBoundary=0");
+getErrorString();
+simulate(SlabConduction,startTime=0,stopTime=0.2,numberOfIntervals=100,tolerance=1e-10,method="dassl",outputFormat="csv",fileNamePrefix="two_end_heating",simflags="-override=rightBoundary=1");
+getErrorString();

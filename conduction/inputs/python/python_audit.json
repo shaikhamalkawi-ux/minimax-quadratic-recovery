@@ -1,0 +1,326 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "test": "one_end_heating Fourier truncation",
+      "value": 0.0,
+      "limit": 1e-12,
+      "pass": true
+    },
+    {
+      "test": "one_end_heating N50 interior balance",
+      "value": 1.3322676295501878e-15,
+      "limit": 1e-10,
+      "pass": true
+    },
+    {
+      "test": "one_end_heating N50 maximum principle",
+      "value": 3.3306690738754696e-16,
+      "limit": 1e-12,
+      "pass": true
+    },
+    {
+      "test": "one_end_heating N100 interior balance",
+      "value": 2.4980018054066022e-15,
+      "limit": 1e-10,
+      "pass": true
+    },
+    {
+      "test": "one_end_heating N100 maximum principle",
+      "value": 2.7755575615628914e-16,
+      "limit": 1e-12,
+      "pass": true
+    },
+    {
+      "test": "one_end_heating N100 convergence ratio",
+      "value": 0.2520149390063177,
+      "limit": 0.35,
+      "pass": true
+    },
+    {
+      "test": "one_end_heating BDF vs sine diagonalization",
+      "value": 1.2500063206744016e-09,
+      "limit": 2e-08,
+      "pass": true
+    },
+    {
+      "test": "one_end_heating BDF tolerance sensitivity",
+      "value": 1.2206935462444335e-09,
+      "limit": 2e-08,
+      "pass": true
+    },
+    {
+      "test": "one_end_heating N200 interior balance",
+      "value": 4.718447854656915e-15,
+      "limit": 1e-10,
+      "pass": true
+    },
+    {
+      "test": "one_end_heating N200 maximum principle",
+      "value": 4.440892098500626e-16,
+      "limit": 1e-12,
+      "pass": true
+    },
+    {
+      "test": "one_end_heating N200 convergence ratio",
+      "value": 0.2504850585461054,
+      "limit": 0.35,
+      "pass": true
+    },
+    {
+      "test": "one_end_heating N400 interior balance",
+      "value": 9.159339953157541e-15,
+      "limit": 1e-10,
+      "pass": true
+    },
+    {
+      "test": "one_end_heating N400 maximum principle",
+      "value": 3.885780586188048e-16,
+      "limit": 1e-12,
+      "pass": true
+    },
+    {
+      "test": "one_end_heating N400 convergence ratio",
+      "value": 0.25012004102999325,
+      "limit": 0.35,
+      "pass": true
+    },
+    {
+      "test": "one_end_heating N800 interior balance",
+      "value": 1.815214645262131e-14,
+      "limit": 1e-10,
+      "pass": true
+    },
+    {
+      "test": "one_end_heating N800 maximum principle",
+      "value": 4.440892098500626e-16,
+      "limit": 1e-12,
+      "pass": true
+    },
+    {
+      "test": "one_end_heating N800 convergence ratio",
+      "value": 0.2500299330300238,
+      "limit": 0.35,
+      "pass": true
+    },
+    {
+      "test": "one_end_heating fine mesh sensor error",
+      "value": 4.7670568007474046e-06,
+      "limit": 1e-05,
+      "pass": true
+    },
+    {
+      "test": "one_end_heating temperature reflection invariance",
+      "value": 1.734723475976807e-17,
+      "limit": 1e-12,
+      "pass": true
+    },
+    {
+      "test": "one_end_heating analytic max_loss_minus_cap",
+      "value": 0.0,
+      "limit": 2e-12,
+      "pass": true
+    },
+    {
+      "test": "one_end_heating analytic max_attainment_gap",
+      "value": 1.5265566588595902e-16,
+      "limit": 2e-12,
+      "pass": true
+    },
+    {
+      "test": "one_end_heating analytic max_nesting_violation",
+      "value": 0.0,
+      "limit": 2e-12,
+      "pass": true
+    },
+    {
+      "test": "one_end_heating FD800 max_loss_minus_cap",
+      "value": 0.0,
+      "limit": 2e-12,
+      "pass": true
+    },
+    {
+      "test": "one_end_heating FD800 max_attainment_gap",
+      "value": 1.3877787807814457e-16,
+      "limit": 2e-12,
+      "pass": true
+    },
+    {
+      "test": "one_end_heating FD800 max_nesting_violation",
+      "value": 0.0,
+      "limit": 2e-12,
+      "pass": true
+    },
+    {
+      "test": "two_end_heating Fourier truncation",
+      "value": 0.0,
+      "limit": 1e-12,
+      "pass": true
+    },
+    {
+      "test": "two_end_heating N50 interior balance",
+      "value": 1.5543122344752192e-15,
+      "limit": 1e-10,
+      "pass": true
+    },
+    {
+      "test": "two_end_heating N50 maximum principle",
+      "value": 4.440892098500626e-16,
+      "limit": 1e-12,
+      "pass": true
+    },
+    {
+      "test": "two_end_heating N100 interior balance",
+      "value": 3.552713678800501e-15,
+      "limit": 1e-10,
+      "pass": true
+    },
+    {
+      "test": "two_end_heating N100 maximum principle",
+      "value": 4.440892098500626e-16,
+      "limit": 1e-12,
+      "pass": true
+    },
+    {
+      "test": "two_end_heating N100 convergence ratio",
+      "value": 0.2520149390062482,
+      "limit": 0.35,
+      "pass": true
+    },
+    {
+      "test": "two_end_heating BDF vs sine diagonalization",
+      "value": 1.8766495024635788e-09,
+      "limit": 2e-08,
+      "pass": true
+    },
+    {
+      "test": "two_end_heating BDF tolerance sensitivity",
+      "value": 1.8235343235417645e-09,
+      "limit": 2e-08,
+      "pass": true
+    },
+    {
+      "test": "two_end_heating N200 interior balance",
+      "value": 6.661338147750939e-15,
+      "limit": 1e-10,
+      "pass": true
+    },
+    {
+      "test": "two_end_heating N200 maximum principle",
+      "value": 4.440892098500626e-16,
+      "limit": 1e-12,
+      "pass": true
+    },
+    {
+      "test": "two_end_heating N200 convergence ratio",
+      "value": 0.2504850585457406,
+      "limit": 0.35,
+      "pass": true
+    },
+    {
+      "test": "two_end_heating N400 interior balance",
+      "value": 1.4099832412739488e-14,
+      "limit": 1e-10,
+      "pass": true
+    },
+    {
+      "test": "two_end_heating N400 maximum principle",
+      "value": 4.440892098500626e-16,
+      "limit": 1e-12,
+      "pass": true
+    },
+    {
+      "test": "two_end_heating N400 convergence ratio",
+      "value": 0.25012004102890106,
+      "limit": 0.35,
+      "pass": true
+    },
+    {
+      "test": "two_end_heating N800 interior balance",
+      "value": 2.942091015256665e-14,
+      "limit": 1e-10,
+      "pass": true
+    },
+    {
+      "test": "two_end_heating N800 maximum principle",
+      "value": 6.661338147750939e-16,
+      "limit": 1e-12,
+      "pass": true
+    },
+    {
+      "test": "two_end_heating N800 convergence ratio",
+      "value": 0.2500299330256567,
+      "limit": 0.35,
+      "pass": true
+    },
+    {
+      "test": "two_end_heating fine mesh sensor error",
+      "value": 4.767056800636382e-06,
+      "limit": 1e-05,
+      "pass": true
+    },
+    {
+      "test": "two_end_heating temperature reflection invariance",
+      "value": 1.0408340855860843e-17,
+      "limit": 1e-12,
+      "pass": true
+    },
+    {
+      "test": "two_end_heating analytic max_loss_minus_cap",
+      "value": 0.0,
+      "limit": 2e-12,
+      "pass": true
+    },
+    {
+      "test": "two_end_heating analytic max_attainment_gap",
+      "value": 8.326672684688674e-17,
+      "limit": 2e-12,
+      "pass": true
+    },
+    {
+      "test": "two_end_heating analytic max_nesting_violation",
+      "value": 0.0,
+      "limit": 2e-12,
+      "pass": true
+    },
+    {
+      "test": "two_end_heating FD800 max_loss_minus_cap",
+      "value": 0.0,
+      "limit": 2e-12,
+      "pass": true
+    },
+    {
+      "test": "two_end_heating FD800 max_attainment_gap",
+      "value": 5.551115123125783e-17,
+      "limit": 2e-12,
+      "pass": true
+    },
+    {
+      "test": "two_end_heating FD800 max_nesting_violation",
+      "value": 0.0,
+      "limit": 2e-12,
+      "pass": true
+    }
+  ],
+  "n_checks": 50,
+  "n_pass": 50,
+  "pair_time_rows_per_truth": 1212,
+  "scope": "Dependent canonical conduction scenario snapshots; no experimental data or physical tank validation. Floating point witness comparisons, not exact arithmetic certificates. No manuscript promotion.",
+  "model_sha256": "b1cb091cb02284237267319ada5f15fd5f256fd75c4a630f402d9a21309ea8ad",
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8"
+  },
+  "diagnostics": {
+    "one_end_heating": {
+      "BDF_nfev": 1152,
+      "tight_BDF_nfev": 2346
+    },
+    "two_end_heating": {
+      "BDF_nfev": 1140,
+      "tight_BDF_nfev": 2314
+    }
+  }
+}

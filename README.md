@@ -26,6 +26,10 @@ Install the pinned Python dependencies from `requirements.txt` (original environ
 
 The unchanged mathematical model is implemented in `model.js`; its standalone copy is embedded in `docs/index.html`. To verify the app against the frozen Python algorithms and an independent numerical polygon projection, install Node.js (tested with Node 22), then run `python tests/verify_app.py --out /tmp/neclos-app-verification.json`. Optional UI smoke test: `python tests/verify_browser.py` with Playwright and Chromium installed. The finite test output `tests/APP_NUMERICAL_VERIFICATION.json` is included. This is software verification, not new experimental validation or an independent mathematical proof.
 
+## Thermal-conduction numerical illustration
+
+The [conduction companion](conduction/README.md) includes the synthetic OpenModelica sensor traces, numerical verification, original figure-generating script and publication-ready figures. It reproduces the supplementary sensor/convergence plots and recovery table from archived data. It is a numerical illustration, not field validation. MATLAB was not executed.
+
 ## Data and rights
 
 `SOURCE_PROVENANCE.md` identifies the three original public data deposits, original hashes, and attribution. The deposits specify CC BY 4.0. Original acquired files are preserved as-is; only the admitted R4 data are used from the radial archive. No restricted datasets, private manuscript archives, referee-style reports, or institutional data are included. The selected research code and demonstration are made publicly accessible at the project owner's request. No software reuse licence is asserted here; a public repository is not itself an open-source licence. Any further reuse or redistribution of the software requires the applicable rights-holder permission. The three source-data licences remain distinct from the software licence.
