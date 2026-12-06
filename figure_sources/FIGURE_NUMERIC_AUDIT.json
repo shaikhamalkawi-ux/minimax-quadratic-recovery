@@ -1,0 +1,105 @@
+{
+  "figure1": {
+    "grid_points": 361201,
+    "exact_zero_class_subset": true,
+    "scalar_integer_spot_checks": 1029,
+    "max_mixed_ratio_grid": 1.1851851851851851,
+    "max_single_ratio_grid": 1.7994925306531204,
+    "attainment_overlays": "analytic loci verified at representative endpoints and interior points"
+  },
+  "figure2": {
+    "vertices": [
+      [
+        2.25,
+        0.25,
+        0.25
+      ],
+      [
+        0.25,
+        2.25,
+        0.25
+      ],
+      [
+        0.25,
+        0.25,
+        2.25
+      ]
+    ],
+    "centroid": [
+      0.9166666666666666,
+      0.9166666666666666,
+      0.9166666666666666
+    ],
+    "weights": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "exact_centroid": "(11/12,11/12,11/12)"
+  },
+  "figure3": {
+    "input": "G=1, a=3/20, b=11/20, eta=0, epsilon=187/1600",
+    "scaled_tolerance": "187/100",
+    "preferred_xy": [
+      "11/20",
+      "1/20"
+    ],
+    "rejected_rectangle_clip_uv": [
+      "3/5",
+      "7/10"
+    ],
+    "nearest_uv": [
+      "7/10",
+      "7/10"
+    ],
+    "nearest_xy": [
+      "7/10",
+      "0"
+    ],
+    "exact_scaled_cap": "187/100",
+    "squared_distance_xy": "1/40",
+    "central_branch_best_squared_distance": "2/25",
+    "interpretation": "Illustration of existing Proposition 3. No measured observation, fitted parameter, new theorem or changed result."
+  },
+  "figureS1": {
+    "minimum": 2.0,
+    "minimizer": 0.0,
+    "r_free": "9/8",
+    "r_mix": "4/3"
+  },
+  "figureS2": {
+    "source": "results/mixed_realized/mixed_realized_pooled.csv",
+    "panels": 5,
+    "values": 40,
+    "unrounded_source_values_used": true
+  },
+  "figureS3": {
+    "source": "Case_A.csv",
+    "native_row_zero_based": 110,
+    "timestamp": "2024-03-31 12:36:00",
+    "elapsed_s": "3300.0",
+    "temperatures_C": [
+      "2649/50",
+      "5741/100",
+      "3789/50",
+      "418/5",
+      "191/2",
+      "1219/10",
+      "663/5"
+    ],
+    "selected_quartet": [
+      "T1",
+      "T7",
+      "T3",
+      "T5"
+    ],
+    "mean_loss": 220.5682,
+    "mean_cap": 54571.296025,
+    "free_loss": 27272.8673875,
+    "mixed_loss": 27272.867387499995,
+    "single_loss": 27272.867387500013,
+    "minimax_cap": 27285.6480125,
+    "exact_zero_premium": true,
+    "merger": "Three identical displayed rows merged; all four selectors retained."
+  }
+}

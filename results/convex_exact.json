@@ -1,0 +1,123 @@
+{
+  "status": "PASS",
+  "scope": "Exact rational primal witness, active lower bound, sharp cap and equality-locus checks. Four explicit support completions in the certificate; continuum proof gives three. Finite audits do not establish priority or instrument accuracy.",
+  "raw_xlsx_decimal_cells": 1782,
+  "recorded": {
+    "pairs": 133836,
+    "mixed_zero": 123553,
+    "single_zero": 97015,
+    "mixed_zero_single_positive": 26538,
+    "mixed_sharp_attainments": 0
+  },
+  "grid": {
+    "points": 160801,
+    "mixed_zero": 98945,
+    "single_zero": 28442,
+    "mixed_zero_single_positive": 70503,
+    "mixed_sharp_attainments": 4
+  },
+  "exact_primal_certificates": 294637,
+  "exact_lower_bound_certificates": 294637,
+  "exact_sharp_cap_and_attainment_checks": 294637,
+  "by_run": [
+    {
+      "run": "GeoTES",
+      "G": 700,
+      "pairs": 2670,
+      "mixed_zero": 2371,
+      "single_zero": 1975,
+      "mixed_zero_single_positive": 396,
+      "mixed_sharp_attainments": 0
+    },
+    {
+      "run": "Case_A",
+      "G": 700,
+      "pairs": 4641,
+      "mixed_zero": 4641,
+      "single_zero": 3939,
+      "mixed_zero_single_positive": 702,
+      "mixed_sharp_attainments": 0
+    },
+    {
+      "run": "Case_A",
+      "G": 560,
+      "pairs": 4641,
+      "mixed_zero": 4280,
+      "single_zero": 3351,
+      "mixed_zero_single_positive": 929,
+      "mixed_sharp_attainments": 0
+    },
+    {
+      "run": "Case_B",
+      "G": 700,
+      "pairs": 6321,
+      "mixed_zero": 5970,
+      "single_zero": 5199,
+      "mixed_zero_single_positive": 771,
+      "mixed_sharp_attainments": 0
+    },
+    {
+      "run": "Case_B",
+      "G": 560,
+      "pairs": 6321,
+      "mixed_zero": 5737,
+      "single_zero": 4577,
+      "mixed_zero_single_positive": 1160,
+      "mixed_sharp_attainments": 0
+    },
+    {
+      "run": "Case_C",
+      "G": 700,
+      "pairs": 6153,
+      "mixed_zero": 6153,
+      "single_zero": 3837,
+      "mixed_zero_single_positive": 2316,
+      "mixed_sharp_attainments": 0
+    },
+    {
+      "run": "Case_C",
+      "G": 560,
+      "pairs": 6153,
+      "mixed_zero": 4761,
+      "single_zero": 3332,
+      "mixed_zero_single_positive": 1429,
+      "mixed_sharp_attainments": 0
+    },
+    {
+      "run": "Case_D",
+      "G": 700,
+      "pairs": 8463,
+      "mixed_zero": 7070,
+      "single_zero": 5297,
+      "mixed_zero_single_positive": 1773,
+      "mixed_sharp_attainments": 0
+    },
+    {
+      "run": "Case_D",
+      "G": 560,
+      "pairs": 8463,
+      "mixed_zero": 6710,
+      "single_zero": 4900,
+      "mixed_zero_single_positive": 1810,
+      "mixed_sharp_attainments": 0
+    },
+    {
+      "run": "R4",
+      "G": 700,
+      "pairs": 40005,
+      "mixed_zero": 40005,
+      "single_zero": 39126,
+      "mixed_zero_single_positive": 879,
+      "mixed_sharp_attainments": 0
+    },
+    {
+      "run": "R4",
+      "G": 300,
+      "pairs": 40005,
+      "mixed_zero": 35855,
+      "single_zero": 21482,
+      "mixed_zero_single_positive": 14373,
+      "mixed_sharp_attainments": 0
+    }
+  ]
+}

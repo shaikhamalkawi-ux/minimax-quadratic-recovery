@@ -1,0 +1,36 @@
+{
+  "scope": "R69 candidate model; exact observations and common box; no historical proof replay",
+  "parent_manifest_checks": {
+    "R69A": 35,
+    "R69B": 19,
+    "R69C": 13
+  },
+  "recorded_pair_rows": 133836,
+  "grid_points": 160801,
+  "independent_cap_checks": 589274,
+  "independent_optimality_checks": 589274,
+  "midpoint_exclusion_checks": 294637,
+  "exact_maximizer_samples": 804,
+  "max_attainment_ratio_discrepancy": 4.440892098500626e-16,
+  "independent_attainment_brackets": 1608,
+  "nearby_strict_checks": 1005,
+  "absolute_corner_checks": 2,
+  "d_star": 0.4624752955742643,
+  "grid": {
+    "panel": "uniform 401x401 diagnostic",
+    "G_C": 1,
+    "rows": 160801,
+    "max_relative_premium": 0.7999853897289797,
+    "max_relative_a_over_G": 0.5,
+    "max_relative_b_over_G": 0.0375,
+    "max_absolute_premium_K2": 0.0625,
+    "max_absolute_premium_over_G2": 0.0625,
+    "max_radius_parity_K2": null,
+    "independent_cap_checks": 321602,
+    "independent_optimality_checks": 321602,
+    "midpoint_exclusion_checks": 160801
+  },
+  "observed_max_relative_premium": 0.799945873052168,
+  "max_recorded_radius_parity_K2": 3.54979420080781e-07,
+  "result": "PASS"
+}

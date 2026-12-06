@@ -1,0 +1,163 @@
+{
+  "status": "PASS",
+  "scope": "Finite browser implementation parity only; no new mathematical or field-validation claim",
+  "observation_cases": 11208,
+  "exact_class_and_equality_checks": 56040,
+  "independent_polygon_projection_cases": 628,
+  "max_radius_gap_normalized": 7.275957614183426e-16,
+  "max_mixed_center_gap_normalized": 1.1823431123048067e-15,
+  "max_witness_gap_normalized": 3.241851231905457e-14,
+  "max_projection_objective_gap_normalized": 8.881784197001252e-16,
+  "missing_numerical_witnesses": 0,
+  "example_consistency_cost": {
+    "threshold": 900,
+    "G": 100,
+    "low": 0,
+    "high": 100,
+    "a": 0,
+    "b": 50,
+    "exact": {
+      "free": true,
+      "mixed": true,
+      "single": false,
+      "mixedEqual": false,
+      "singleEqual": false
+    },
+    "radii": [
+      703.125,
+      833.3333333333333,
+      1250
+    ],
+    "centers": [
+      [
+        703.125,
+        703.125,
+        703.125
+      ],
+      [
+        572.9166666666667,
+        572.9166666666667,
+        572.9166666666667
+      ],
+      [
+        156.25,
+        156.25,
+        156.25
+      ]
+    ],
+    "consistent": [
+      50,
+      50
+    ],
+    "support": [
+      {
+        "weight": 0.33333333333333337,
+        "x": 0,
+        "y": 100
+      },
+      {
+        "weight": 0.33333333333333337,
+        "x": 100,
+        "y": 0
+      },
+      {
+        "weight": 0.33333333333333326,
+        "x": 100,
+        "y": 100
+      }
+    ],
+    "mean": {
+      "completion": [
+        25,
+        25
+      ],
+      "radius": 1406.25,
+      "center": [
+        0,
+        156.25,
+        156.25
+      ]
+    },
+    "projection": null,
+    "projectCandidates": 0,
+    "preferredExact": false
+  },
+  "example_minimum_change": {
+    "threshold": 1168.75,
+    "G": 100,
+    "low": 0,
+    "high": 100,
+    "a": 15,
+    "b": 55,
+    "exact": {
+      "free": true,
+      "mixed": true,
+      "single": true,
+      "mixedEqual": false,
+      "singleEqual": false
+    },
+    "radii": [
+      612.4999999999999,
+      692.3076923076924,
+      1065.2692569068709
+    ],
+    "centers": [
+      [
+        528.1249999999999,
+        612.4999999999999,
+        612.4999999999999
+      ],
+      [
+        363.94230769230734,
+        532.6923076923077,
+        532.6923076923077
+      ],
+      [
+        56.24999999999996,
+        159.73074309312898,
+        1065.2692569068704
+      ]
+    ],
+    "consistent": [
+      95.27692569068707,
+      4.72307430931293
+    ],
+    "support": [
+      {
+        "weight": 0.34615384615384615,
+        "x": 0,
+        "y": 100
+      },
+      {
+        "weight": 0.34615384615384615,
+        "x": 100,
+        "y": 0
+      },
+      {
+        "weight": 0.3076923076923077,
+        "x": 99.99999999999997,
+        "y": 99.99999999999997
+      }
+    ],
+    "mean": {
+      "completion": [
+        35,
+        35
+      ],
+      "radius": 1125,
+      "center": [
+        0,
+        100.00000000000001,
+        99.99999999999999
+      ]
+    },
+    "projection": {
+      "x": 69.99999999999994,
+      "y": 0,
+      "cap": 1168.75,
+      "distance": 249.9999999999981
+    },
+    "projectCandidates": 16,
+    "preferredExact": false
+  }
+}

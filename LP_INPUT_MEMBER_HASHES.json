@@ -1,0 +1,9 @@
+{
+  "original_parent_sha256": "9144d59f61de42b9ac65bf18ea85ccafcd839e3ef4833993d45636386825f9aa",
+  "members": {
+    "code/closed_form.py": "b1cb091cb02284237267319ada5f15fd5f256fd75c4a630f402d9a21309ea8ad",
+    "source/1.Thermocouple Measurements.xlsx": "6fdf00d4a3e17e6da2b212a52e2e11d71af7dc5f7764a5f80d84473a85887597",
+    "source/Copper-slag packed-bed TES - temperature measureme.zip": "9ecd4ca3e4188f46451c38322da35e8d133568623fe963e6f70f3cccd3ac4e3c",
+    "source/Temperature and velocity time series of a horizontal flow Packed-Bed Thermal Energy Storage System.zip": "0111e02f6114463e0b45a7d5d86c40f271e5718ad5116c743b50dd54c271561d"
+  }
+}

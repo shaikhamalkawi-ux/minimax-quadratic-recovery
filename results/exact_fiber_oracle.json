@@ -1,0 +1,82 @@
+{
+  "status": "PASS",
+  "scope": "Exact rational trial-cap and midpoint feasibility; finite audit, not a continuum proof or physical certificate",
+  "recorded_pair_envelope_rows": 133836,
+  "recorded_equal_rows": 97015,
+  "grid_points": 40401,
+  "grid_equal_rows": 7164,
+  "equality_mismatches": 0,
+  "exact_relative_cap_checks": 174237,
+  "exact_additive_cap_checks": 174237,
+  "exact_midpoint_exclusion_checks": 174237,
+  "raw_xlsx_decimal_cell_checks": 1782,
+  "radical_sign_self_checks": 9805,
+  "rows": [
+    {
+      "panel": "GeoTES",
+      "G_C": 700,
+      "pair_rows": 2670,
+      "equal_rows": 1975
+    },
+    {
+      "panel": "Case_A",
+      "G_C": 700,
+      "pair_rows": 4641,
+      "equal_rows": 3939
+    },
+    {
+      "panel": "Case_A",
+      "G_C": 560,
+      "pair_rows": 4641,
+      "equal_rows": 3351
+    },
+    {
+      "panel": "Case_B",
+      "G_C": 700,
+      "pair_rows": 6321,
+      "equal_rows": 5199
+    },
+    {
+      "panel": "Case_B",
+      "G_C": 560,
+      "pair_rows": 6321,
+      "equal_rows": 4577
+    },
+    {
+      "panel": "Case_C",
+      "G_C": 700,
+      "pair_rows": 6153,
+      "equal_rows": 3837
+    },
+    {
+      "panel": "Case_C",
+      "G_C": 560,
+      "pair_rows": 6153,
+      "equal_rows": 3332
+    },
+    {
+      "panel": "Case_D",
+      "G_C": 700,
+      "pair_rows": 8463,
+      "equal_rows": 5297
+    },
+    {
+      "panel": "Case_D",
+      "G_C": 560,
+      "pair_rows": 8463,
+      "equal_rows": 4900
+    },
+    {
+      "panel": "R4",
+      "G_C": 700,
+      "pair_rows": 40005,
+      "equal_rows": 39126
+    },
+    {
+      "panel": "R4",
+      "G_C": 300,
+      "pair_rows": 40005,
+      "equal_rows": 21482
+    }
+  ]
+}

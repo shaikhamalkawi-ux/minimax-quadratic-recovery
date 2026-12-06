@@ -1,0 +1,20 @@
+{
+  "baseline_sha256": "9144d59f61de42b9ac65bf18ea85ccafcd839e3ef4833993d45636386825f9aa",
+  "manifest_checks": 43,
+  "source_hashes": [
+    "6fdf00d4a3e17e6da2b212a52e2e11d71af7dc5f7764a5f80d84473a85887597",
+    "0111e02f6114463e0b45a7d5d86c40f271e5718ad5116c743b50dd54c271561d",
+    "9ecd4ca3e4188f46451c38322da35e8d133568623fe963e6f70f3cccd3ac4e3c"
+  ],
+  "pair_envelope_rows": 133836,
+  "mixed_zero": 123553,
+  "single_zero": 97015,
+  "mixed_zero_single_positive": 26538,
+  "grid_points": 160801,
+  "grid_max_mixed_ratio": 1.1851851851851851,
+  "grid_attainment_points": 4,
+  "max_witness_error_scaled": 8.881784197001252e-16,
+  "independent_lp_cases": 489,
+  "max_lp_discrepancy_scaled": 3.108624468950438e-14,
+  "scope": "Convex average of admissible indicator vectors. No stochastic law, no expected-loss randomized decision, no field-performance claim."
+}

@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "scope": "Retrospective fixed hull witness; no truth-based selection; dependent repeated masks/boxes; no engineering deployment claim.",
+  "pair_envelope_witness_checks": 133836,
+  "quartet_mask_envelope_cases": 994290,
+  "actual_error_bound_checks": 3977160,
+  "raw_xlsx_decimal_cell_checks": 1782,
+  "inherited_pooled_checks": 35,
+  "max_inherited_gap_K2": 7.275957614183426e-12,
+  "max_three_support_reconstruction_gap_K2": 3.637978807091713e-11,
+  "max_hull_radius_gap_K2": 5.820766091346741e-11,
+  "max_radius_order_violation_K2": 1.4551915228366852e-11,
+  "max_actual_error_excess_K2": 0.0
+}

@@ -1,0 +1,18 @@
+{
+  "result": "PASS",
+  "source_archives": 3,
+  "parent_archives": 5,
+  "parent_manifest_checks": 89,
+  "source_pair_rows": 133836,
+  "weighted_mask_cases": 994290,
+  "exact_equal_pair_rows": 97015,
+  "exact_classification_mismatches": 0,
+  "exact_grid_points": 160801,
+  "exact_grid_equal_count": 28442,
+  "recorded_error_bound_checks": 3977160,
+  "recorded_radius_discrepancy_K2": 3.54979420080781e-07,
+  "closed_witness_radius_gap_K2": 8.003553375601768e-11,
+  "archived_witness_radius_gap_K2": 1.0000949259847403e-06,
+  "source_pair_discrepancy_C": 0.0,
+  "scope": "exact integer classification of finite recorded decimal readings; no instrument or physical-model certificate"
+}

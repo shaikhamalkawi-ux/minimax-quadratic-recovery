@@ -1,0 +1,110 @@
+{
+  "normalized_radius_checks": [
+    {
+      "test": "601 x 601 grid",
+      "cases": 361201,
+      "max_radius_difference": 8.326672684688674e-17,
+      "max_witness_difference": 6.938893903907228e-17,
+      "max_relative_ratio": 1.7994925306531204,
+      "max_additive": 0.0625
+    },
+    {
+      "test": "seeded uniform pairs",
+      "cases": 250000,
+      "max_radius_difference": 6.938893903907228e-17,
+      "max_witness_difference": 8.326672684688674e-17,
+      "max_relative_ratio": 1.7999998976838498,
+      "max_additive": 0.06249978021488975
+    },
+    {
+      "test": "sharp attainment segment",
+      "cases": 2001,
+      "max_radius_difference": 2.7755575615628914e-17,
+      "max_witness_difference": 0.0,
+      "max_relative_ratio": 1.8,
+      "max_additive": 0.05347084975412579
+    }
+  ],
+  "total_cases": 613202,
+  "variance_rows": [
+    {
+      "panel": "GeoTES",
+      "G": 700,
+      "pair_rows": 2670,
+      "midpoint_variance_exceeds_fiber_max": 595,
+      "maximum_excess_K2": 18571.5
+    },
+    {
+      "panel": "Case_A",
+      "G": 700,
+      "pair_rows": 4641,
+      "midpoint_variance_exceeds_fiber_max": 501,
+      "maximum_excess_K2": 10190.0490625
+    },
+    {
+      "panel": "Case_A",
+      "G": 560,
+      "pair_rows": 4641,
+      "midpoint_variance_exceeds_fiber_max": 689,
+      "maximum_excess_K2": 8043.486490625
+    },
+    {
+      "panel": "Case_B",
+      "G": 700,
+      "pair_rows": 6321,
+      "midpoint_variance_exceeds_fiber_max": 867,
+      "maximum_excess_K2": 15963.7741
+    },
+    {
+      "panel": "Case_B",
+      "G": 560,
+      "pair_rows": 6321,
+      "midpoint_variance_exceeds_fiber_max": 1162,
+      "maximum_excess_K2": 10882.53465
+    },
+    {
+      "panel": "Case_C",
+      "G": 700,
+      "pair_rows": 6153,
+      "midpoint_variance_exceeds_fiber_max": 758,
+      "maximum_excess_K2": 10168.6540625
+    },
+    {
+      "panel": "Case_C",
+      "G": 560,
+      "pair_rows": 6153,
+      "midpoint_variance_exceeds_fiber_max": 872,
+      "maximum_excess_K2": 8155.2891625
+    },
+    {
+      "panel": "Case_D",
+      "G": 700,
+      "pair_rows": 8463,
+      "midpoint_variance_exceeds_fiber_max": 1677,
+      "maximum_excess_K2": 15869.530115625
+    },
+    {
+      "panel": "Case_D",
+      "G": 560,
+      "pair_rows": 8463,
+      "midpoint_variance_exceeds_fiber_max": 2285,
+      "maximum_excess_K2": 10760.2261
+    },
+    {
+      "panel": "R4",
+      "G": 700,
+      "pair_rows": 40005,
+      "midpoint_variance_exceeds_fiber_max": 799,
+      "maximum_excess_K2": 2327.6254958343666
+    },
+    {
+      "panel": "R4",
+      "G": 300,
+      "pair_rows": 40005,
+      "midpoint_variance_exceeds_fiber_max": 4707,
+      "maximum_excess_K2": 2419.282440807405
+    }
+  ],
+  "total_pair_envelope_rows": 133836,
+  "total_variance_violations": 14912
+}

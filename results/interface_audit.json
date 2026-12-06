@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "raw_rational_rows": 133836,
+  "raw_equal_rows": 97015,
+  "exact_rectangle_grid_checks": 10201,
+  "rational_scale_checks": 5733,
+  "floating_radius_and_witness_scale_cases": 3969,
+  "invalid_or_unsupported_scale_rejections": 20,
+  "small_scale_bug_closed": true,
+  "zero_box_equality": true,
+  "scope": "Exact scalar rational classifier; floating radii/witnesses are approximate and width-limited"
+}

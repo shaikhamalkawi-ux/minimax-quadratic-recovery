@@ -1,0 +1,38 @@
+{
+  "consistency_geometry.pdf": {
+    "data_and_labels_before_after_sha256": "95bb4275177702ceaf7b037a6136f39740488ab023e1aa5a80ccced92dd291dd",
+    "identical": true,
+    "axis_count": 4,
+    "text_repositioned": false
+  },
+  "three_state_geometry.pdf": {
+    "data_and_labels_before_after_sha256": "37a7febffa545c64056b62a44dd5d6bb6c19a91e7a4a83563c4e4cfe6270b92a",
+    "identical": true,
+    "axis_count": 2,
+    "text_repositioned": true
+  },
+  "minimum_change_geometry.pdf": {
+    "data_and_labels_before_after_sha256": "95940f59b25a9cc364aa6555a4dc0ce733878f6fdf70daba239811066d3c0bc0",
+    "identical": true,
+    "axis_count": 2,
+    "text_repositioned": true
+  },
+  "scalar_envelope.pdf": {
+    "data_and_labels_before_after_sha256": "64cda0dfedc4d6375a071c174545b34093eecb3e93453d99b2f044e970ce554b",
+    "identical": true,
+    "axis_count": 1,
+    "text_repositioned": false
+  },
+  "error_guarantee_comparison.pdf": {
+    "data_and_labels_before_after_sha256": "c3ecd40dd57b98ffd7a270ce78c462bba1c9c1637b49ca9a9a1eafe2ef7c8387",
+    "identical": true,
+    "axis_count": 2,
+    "text_repositioned": false
+  },
+  "packed_bed_application.pdf": {
+    "data_and_labels_before_after_sha256": "b13cb022d2c40e32c681e81572b1a0c2432105f9cc1a503806c98a4802732b7b",
+    "identical": true,
+    "axis_count": 2,
+    "text_repositioned": false
+  }
+}
