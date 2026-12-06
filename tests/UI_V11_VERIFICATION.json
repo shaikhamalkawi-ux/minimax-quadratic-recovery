@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "checks": 747,
+  "generated_cases": 120,
+  "widths": [
+    320,
+    390,
+    768,
+    1280
+  ],
+  "scope": "UI integration, exports and new derived display calculations; no new experimental validation",
+  "external_network_requests": 0,
+  "model_embedded_identity": true
+}

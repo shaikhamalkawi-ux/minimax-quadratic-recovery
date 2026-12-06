@@ -12,11 +12,19 @@ Research companion to **Exact Minimax Optimization under Consistency Constraints
 
 The browser's feasibility and equality decisions use integer arithmetic for supported finite-decimal inputs. Radii, centers, weights and minimum-change coordinates are numerical. See the input restrictions and claim boundaries in the app. The example is analytic, not a new physical experiment. All inputs stay in the browser. The tool does not recover the actual hidden temperatures with a guaranteed physical error, optimize sensor networks or demonstrate energy savings. The recorded-data negative finding remains: mean completion has the smallest median realized indicator error among the fixed selectors in all five panels, despite weaker worst-case guarantees.
 
+## Browser interface 1.1
+
+Choose one of the three built-in examples, or enter the two known readings, interval and tolerance. The application reports exact decimal feasibility for the three report classes, numerical minimax radii and tolerance margins, relative consistency premiums, the mean-completion reference, and numerical minimum-change results. The completion-space diagram shows numerically clipped feasible polygons; the exact decision, not the drawing, determines feasibility. The indicator tables include coordinate envelopes and within-envelope tolerance intervals. The latter do not establish joint consistency.
+
+Export the current calculation as JSON or CSV, or print/save a PDF using the browser. Exports distinguish exact decisions from numerical witnesses, include the input values and scope, and are not physical measurement certificates. The original mathematical model is byte-identical to the previous release. The interface works on small screens and hides stale results until recalculation. No input is sent to a server.
+
+For the v1.1 browser integration check, run `python tests/verify_ui_v11.py` with Playwright and Chromium installed (set `CHROMIUM_PATH` if required). The archived result is `tests/UI_V11_VERIFICATION.json`. This finite test checks exports, responsive rendering and new derived display calculations; it is not new scientific or field validation.
+
 ## Reproduction
 
 Install the pinned Python dependencies from `requirements.txt` (original environment: Python 3.13.5), then run `bash RUN_CORE_REVIEW.sh` and `bash RUN_FIGURES.sh` separately. The wrapper verifies the immutable source hashes and compares each generated result against its archived reference. These reproduce the six supported verification stages and the six publication figures. Platform/library differences may affect byte-level numeric or figure output. The code and archived data are unchanged from the reduced research companion. The legacy raw-source/archived-witness and sharp-premium replay programs require historical dependencies that are not part of this release candidate; those results are supplied as frozen references, not claimed as fully executable here.
 
-The new app is implemented in `model.js`; its standalone copy is embedded in `docs/index.html`. To verify the app against the frozen Python algorithms and an independent numerical polygon projection, install Node.js (tested with Node 22), then run `python tests/verify_app.py --out /tmp/neclos-app-verification.json`. Optional UI smoke test: `python tests/verify_browser.py` with Playwright and Chromium installed. The finite test output `tests/APP_NUMERICAL_VERIFICATION.json` is included. This is software verification, not new experimental validation or an independent mathematical proof.
+The unchanged mathematical model is implemented in `model.js`; its standalone copy is embedded in `docs/index.html`. To verify the app against the frozen Python algorithms and an independent numerical polygon projection, install Node.js (tested with Node 22), then run `python tests/verify_app.py --out /tmp/neclos-app-verification.json`. Optional UI smoke test: `python tests/verify_browser.py` with Playwright and Chromium installed. The finite test output `tests/APP_NUMERICAL_VERIFICATION.json` is included. This is software verification, not new experimental validation or an independent mathematical proof.
 
 ## Data and rights
 
