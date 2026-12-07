@@ -1,0 +1,85 @@
+{
+  "description": "Deterministic finite-grid LP validation; global correctness follows from proof.",
+  "cases": [
+    {
+      "delta_exact": "0",
+      "grid_state_count": 49,
+      "free_radius_exact": "9/128",
+      "mixed_radius_exact": "1/12",
+      "mixed_to_free_exact": "32/27",
+      "linear_program_radius": 0.08333333333333333,
+      "positive_support_count": 3,
+      "status": "PASS"
+    },
+    {
+      "delta_exact": "1/100",
+      "grid_state_count": 343,
+      "free_radius_exact": "22801/320000",
+      "mixed_radius_exact": "17/200",
+      "mixed_to_free_exact": "27200/22801",
+      "linear_program_radius": 0.085,
+      "positive_support_count": 3,
+      "status": "PASS"
+    },
+    {
+      "delta_exact": "1/20",
+      "grid_state_count": 343,
+      "free_radius_exact": "961/12800",
+      "mixed_radius_exact": "11/120",
+      "mixed_to_free_exact": "3520/2883",
+      "linear_program_radius": 0.09166666666666667,
+      "positive_support_count": 3,
+      "status": "PASS"
+    },
+    {
+      "delta_exact": "1/10",
+      "grid_state_count": 343,
+      "free_radius_exact": "2/25",
+      "mixed_radius_exact": "1/10",
+      "mixed_to_free_exact": "5/4",
+      "linear_program_radius": 0.09999999999999999,
+      "positive_support_count": 3,
+      "status": "PASS"
+    },
+    {
+      "delta_exact": "1/4",
+      "grid_state_count": 343,
+      "free_radius_exact": "49/512",
+      "mixed_radius_exact": "1/8",
+      "mixed_to_free_exact": "64/49",
+      "linear_program_radius": 0.12499999999999999,
+      "positive_support_count": 3,
+      "status": "PASS"
+    },
+    {
+      "delta_exact": "2/5",
+      "grid_state_count": 343,
+      "free_radius_exact": "361/3200",
+      "mixed_radius_exact": "3/20",
+      "mixed_to_free_exact": "480/361",
+      "linear_program_radius": 0.15,
+      "positive_support_count": 3,
+      "status": "PASS"
+    },
+    {
+      "delta_exact": "49/100",
+      "grid_state_count": 343,
+      "free_radius_exact": "39601/320000",
+      "mixed_radius_exact": "33/200",
+      "mixed_to_free_exact": "52800/39601",
+      "linear_program_radius": 0.16499999999999998,
+      "positive_support_count": 3,
+      "status": "PASS"
+    },
+    {
+      "delta_exact": "1/2",
+      "grid_state_count": 343,
+      "free_radius_exact": "1/8",
+      "mixed_radius_exact": "1/6",
+      "mixed_to_free_exact": "4/3",
+      "linear_program_radius": 0.16666666666666669,
+      "positive_support_count": 3,
+      "status": "PASS"
+    }
+  ]
+}

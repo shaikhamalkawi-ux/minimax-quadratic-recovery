@@ -1,0 +1,4 @@
+b1cb091cb02284237267319ada5f15fd5f256fd75c4a630f402d9a21309ea8ad  code/closed_form.py
+69d4d706b4d8bde8457ae5d74ac6dfec4ecf294375d8d1c3481ebc30331ec3b4  results/mixed_realized/mixed_realized_pooled.csv
+0111e02f6114463e0b45a7d5d86c40f271e5718ad5116c743b50dd54c271561d  source/Temperature and velocity time series of a horizontal flow Packed-Bed Thermal Energy Storage System.zip
+7961dab7e92c0f66d5face5b6194c1ca9e9cbe1e60831fcb9872e23c629cb110  conduction/INPUT_MANIFEST.json

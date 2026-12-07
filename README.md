@@ -1,13 +1,13 @@
-# Minimax quadratic recovery — Neclos
+# Sharp Minimax Bounds for Consistent Recovery of Balanced Quadratic Contrasts
 
-Research companion to **Exact Minimax Optimization under Consistency Constraints: Sharp Bounds for Balanced Quadratic Contrasts**.
+Neclos research companion: analytical recovery bounds, numerical verification, public data, and an interactive common-box demonstration.
 
 ## Interactive demonstration
 
 **[Launch the interactive web application](https://shaikhamalkawi-ux.github.io/minimax-quadratic-recovery/).** The HTML + JavaScript interface runs entirely in the browser, without server-side computation, an account, a database, external JavaScript libraries or user-data upload. Python is reserved for scientific reproduction and verification. The application links back to the [public repository](https://github.com/shaikhamalkawi-ux/minimax-quadratic-recovery). For offline use, download and open [`docs/index.html`](docs/index.html) in a browser.
 
 - **Consistency cost:** observations 0 and 50 in [0,100], tolerance 900 (squared reading units). Free, convex-average and single-state optimal radii are 703.125, 833.333… and 1250. The first two classes can meet the tolerance; the third cannot. The free midpoint is not a single compatible state.
-- **Minimum change:** observations 15 and 55 in [0,100], preferred missing pair (55,5), tolerance 1168.75. A minimum-change solution is (70,0), with squared change 250. The app illustrates the common-box, zero-robustness-reserve case of Proposition 3. Numerical boundary witnesses are approximate, not exact certificates.
+- **Minimum change:** observations 15 and 55 in [0,100], preferred missing pair (55,5), tolerance 1168.75. A minimum-change solution is (70,0), with squared change 250. The app illustrates the common-box, zero-robustness-reserve minimum-change construction. Numerical boundary witnesses are approximate, not exact certificates.
 - **Zero premium:** an example where the free and constrained radii are equal; equality does not make the canonical midpoint a compatible state.
 
 The browser's feasibility and equality decisions use integer arithmetic for supported finite-decimal inputs. Radii, centers, weights and minimum-change coordinates are numerical. See the input restrictions and claim boundaries in the app. The example is analytic, not a new physical experiment. All inputs stay in the browser. The tool does not recover the actual hidden temperatures with a guaranteed physical error, optimize sensor networks or demonstrate energy savings. The recorded-data negative finding remains: mean completion has the smallest median realized indicator error among the fixed selectors in all five panels, despite weaker worst-case guarantees.
@@ -22,16 +22,52 @@ For the v1.1 browser integration check, run `python tests/verify_ui_v11.py` with
 
 ## Reproduction
 
-Install the pinned Python dependencies from `requirements.txt` (original environment: Python 3.13.5), then run `bash RUN_CORE_REVIEW.sh` and `bash RUN_FIGURES.sh` separately. The wrapper verifies the immutable source hashes and compares each generated result against its archived reference. These reproduce the six supported verification stages and the six publication figures. Platform/library differences may affect byte-level numeric or figure output. The code and archived data are unchanged from the reduced research companion. The legacy raw-source/archived-witness and sharp-premium replay programs require historical dependencies that are not part of this release candidate; those results are supplied as frozen references, not claimed as fully executable here.
+Install the pinned Python dependencies from `requirements.txt` (the inherited reference environment used Python 3.13.5):
+
+```bash
+python -m pip install -r requirements.txt
+bash RUN_CORE_REVIEW.sh
+```
+
+`RUN_CORE_REVIEW.sh` reproduces the six supported verification stages. The frozen `bash RUN_FIGURES.sh` path still reproduces its **six historical figures** and checks their archived audits and PDF hashes.
+
+For the **current nine publication figures**—main F1–3 and supplementary S1–6—use the complete [publication figure companion](publication_figures/README.md):
+
+```bash
+python publication_figures/build_all.py --out ./rebuilt_publication_figures
+```
+
+This wrapper combines the inherited six-figure generator, reporting workflow, and two conduction figures. It verifies archived input identity, checks the plotted calculations, and records PDF hashes and the figure map. Add `--strict-pdf-hashes` to require byte-identical reference PDFs; platform, library, and font differences may affect those bytes. The conduction portion replays archived native outputs and evaluates the analytical reference; it does not rerun OpenModelica, DASSL, MATLAB, or Python BDF simulations.
+
+The inherited model algorithms and recorded inputs are preserved. The legacy raw-source/archived-witness and sharp-premium replay programs require historical dependencies that are not part of this companion; those results remain frozen references, not a claim that every historical pipeline is executable here.
 
 The unchanged mathematical model is implemented in `model.js`; its standalone copy is embedded in `docs/index.html`. To verify the app against the frozen Python algorithms and an independent numerical polygon projection, install Node.js (tested with Node 22), then run `python tests/verify_app.py --out /tmp/neclos-app-verification.json`. Optional UI smoke test: `python tests/verify_browser.py` with Playwright and Chromium installed. The finite test output `tests/APP_NUMERICAL_VERIFICATION.json` is included. This is software verification, not new experimental validation or an independent mathematical proof.
 
+
+## Interval observations
+
+The separate [interval-observations module](interval_observations/README.md) tests whether one state in a four-coordinate interval box can meet a requested maximum-component error for the three balanced squared contrasts. It covers exact, missing, and interval-valued readings. Signed contrast bands reduce feasibility to nine fixed directions; the implementation uses exact rational comparisons and returns a certified bracket for the single-state radius.
+
+```bash
+python interval_observations/interval_recovery.py --demo
+python interval_observations/interval_recovery.py \
+  --input interval_observations/example_intervals.json --bits 40
+python -m pip install -r interval_observations/requirements-verification.txt
+python interval_observations/verify_interval_recovery.py \
+  --out interval_validation.json
+```
+
+Use decimal or fractional strings in JSON for exact input values. The saved validation is finite software verification against independent linear programming and known special cases; it is not a substitute for the accompanying proof. The module supplies exact feasibility decisions and radius brackets, not an exact reconstruction of the unknown true state. The browser application retains its original two-exact-reading common-box model.
+
+The analytical interval extension also identifies a sharp limit to the old mixed/free premium. For the family `K_delta = {0} × [(1/2-delta)G, (1/2+delta)G] × [0,G]^2`, with `0 <= delta <= 1/2`, the radii are `R_f = G^2(3/2+delta)^2/32` and `R_mix = G^2(1+2delta)/12`. Their ratio increases from `32/27` to `4/3`. Thus the exact-reading constant must not be applied unchanged to uncertain observations. This is an analytical result for the stated family, not a new experiment or a guarantee for every uncertainty model.
+
 ## Thermal-conduction numerical illustration
 
-The [conduction companion](conduction/README.md) includes the synthetic OpenModelica sensor traces, numerical verification, original figure-generating script and publication-ready figures. It reproduces the supplementary sensor/convergence plots and recovery table from archived data. It is a numerical illustration, not field validation. MATLAB was not executed.
+The [conduction companion](conduction/README.md) includes the synthetic OpenModelica sensor traces, numerical verification, original figure-generating script and publication-ready figures. It reproduces the sensor/convergence plots and recovery table from archived data. The current supplementary S5–S6 presentation is rebuilt by `publication_figures/build_all.py`. It is a numerical illustration, not field validation. MATLAB was not executed.
 
 ## Data and rights
 
 `SOURCE_PROVENANCE.md` identifies the three original public data deposits, original hashes, and attribution. The deposits specify CC BY 4.0. Original acquired files are preserved as-is; only the admitted R4 data are used from the radial archive. No restricted datasets, private manuscript archives, referee-style reports, or institutional data are included. The selected research code and demonstration are made publicly accessible at the project owner's request. No software reuse licence is asserted here; a public repository is not itself an open-source licence. Any further reuse or redistribution of the software requires the applicable rights-holder permission. The three source-data licences remain distinct from the software licence.
 
 For citations, use the manuscript title and the original data DOIs in the provenance file. No article DOI, journal acceptance or worldwide publication priority is claimed.
+

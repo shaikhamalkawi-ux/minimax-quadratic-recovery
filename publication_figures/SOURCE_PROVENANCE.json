@@ -1,0 +1,44 @@
+{
+  "source_set": "R122-EP5 publication figure generators supplied for the current manuscript",
+  "transformation_scope": "Repository/output path adaptation only; no changes to scientific calculation or plotting data",
+  "inherited_generators": [
+    {
+      "filename": "build_conduction_ep2.py",
+      "supplied_sha256": "fa9364171a33eaff303874bd992da6d78c5740518462caf33ef50619dc89f37b",
+      "prepared_sha256": "32e3c99fdb555a5c6dc8c6ee4ea00d87a9f35d7cc0bc97552627966878de2809",
+      "byte_identical": false,
+      "change": "Explicit --repo and --out CLI arguments replace the fixed conduction directory layout."
+    },
+    {
+      "filename": "build_figures_editorial.py",
+      "supplied_sha256": "3b751073a7fedfc903db540ae10ec1ef89713564b25458f3109bbfab4c56471e",
+      "prepared_sha256": "3b751073a7fedfc903db540ae10ec1ef89713564b25458f3109bbfab4c56471e",
+      "byte_identical": true,
+      "change": "None."
+    },
+    {
+      "filename": "build_workflow.py",
+      "supplied_sha256": "b7cbe5d159e9b9724d9f8891bad61d400c9f709d60d00de12979513b93a57f27",
+      "prepared_sha256": "b7cbe5d159e9b9724d9f8891bad61d400c9f709d60d00de12979513b93a57f27",
+      "byte_identical": true,
+      "change": "None."
+    },
+    {
+      "filename": "ep2_style.py",
+      "supplied_sha256": "a10eb4686c1e3bb8e9a76c1a4cff53beaf9273f269401a6d49d4d8545a114d6c",
+      "prepared_sha256": "a10eb4686c1e3bb8e9a76c1a4cff53beaf9273f269401a6d49d4d8545a114d6c",
+      "byte_identical": true,
+      "change": "None."
+    },
+    {
+      "filename": "figure_editorial_hook.py",
+      "supplied_sha256": "cf03eb2b950d4e47c315774f4ebeb223f81edccd65dbfb43ff265ac50550d030",
+      "prepared_sha256": "cf03eb2b950d4e47c315774f4ebeb223f81edccd65dbfb43ff265ac50550d030",
+      "byte_identical": true,
+      "change": "None."
+    }
+  ],
+  "new_wrapper": "build_all.py orchestrates the inherited six-figure, workflow, and two-figure conduction builders",
+  "reference_figures": "Nine PDFs in the current publication source set, identified by REFERENCE_PDF_SHA256SUMS.txt",
+  "licence": "No software licence is added or changed; see repository README."
+}
