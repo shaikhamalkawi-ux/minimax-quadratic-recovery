@@ -1,0 +1,363 @@
+{
+  "seed": 12420261208,
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "cpu": "INTEL(R) XEON(R) PLATINUM 8573C"
+  },
+  "ordinary_queries": 576,
+  "exact_pass": 558,
+  "exact_fail": 18,
+  "lp_disagreements": 0,
+  "float_nine_disagreements": 0,
+  "lp_max_normalized_squared_cap_excess": 6.661338147750939e-16,
+  "performance": {
+    "exact_nine": {
+      "median_ms": 0.519198,
+      "p95_ms": 0.71959525,
+      "total_seconds_per_round": [
+        0.32620943,
+        0.324348907,
+        0.32479872
+      ]
+    },
+    "direct_lp": {
+      "median_ms": 5.359618,
+      "p95_ms": 10.945304,
+      "total_seconds_per_round": [
+        3.253988434,
+        3.317318025,
+        3.250931508
+      ]
+    },
+    "float_nine": {
+      "median_ms": 0.105194,
+      "p95_ms": 0.14618275,
+      "total_seconds_per_round": [
+        0.066594155,
+        0.068535845,
+        0.070193258
+      ]
+    }
+  },
+  "stress": [
+    {
+      "exponent": 0,
+      "direction": 0,
+      "radius": "3/16",
+      "exact": true,
+      "lp": true,
+      "float_nine": true,
+      "lp_scaled_cap_excess": 0.0,
+      "lp_branches": 1
+    },
+    {
+      "exponent": 4,
+      "direction": -1,
+      "radius": "937/5000",
+      "exact": false,
+      "lp": false,
+      "float_nine": false,
+      "lp_scaled_cap_excess": null,
+      "lp_branches": 8
+    },
+    {
+      "exponent": 4,
+      "direction": 1,
+      "radius": "469/2500",
+      "exact": true,
+      "lp": true,
+      "float_nine": true,
+      "lp_scaled_cap_excess": 0.0,
+      "lp_branches": 1
+    },
+    {
+      "exponent": 8,
+      "direction": -1,
+      "radius": "18749999/100000000",
+      "exact": false,
+      "lp": false,
+      "float_nine": false,
+      "lp_scaled_cap_excess": null,
+      "lp_branches": 8
+    },
+    {
+      "exponent": 8,
+      "direction": 1,
+      "radius": "18750001/100000000",
+      "exact": true,
+      "lp": true,
+      "float_nine": true,
+      "lp_scaled_cap_excess": 0.0,
+      "lp_branches": 1
+    },
+    {
+      "exponent": 10,
+      "direction": -1,
+      "radius": "1874999999/10000000000",
+      "exact": false,
+      "lp": true,
+      "float_nine": true,
+      "lp_scaled_cap_excess": 0.0,
+      "lp_branches": 1
+    },
+    {
+      "exponent": 10,
+      "direction": 1,
+      "radius": "1875000001/10000000000",
+      "exact": true,
+      "lp": true,
+      "float_nine": true,
+      "lp_scaled_cap_excess": 0.0,
+      "lp_branches": 1
+    },
+    {
+      "exponent": 12,
+      "direction": -1,
+      "radius": "187499999999/1000000000000",
+      "exact": false,
+      "lp": true,
+      "float_nine": true,
+      "lp_scaled_cap_excess": 0.0,
+      "lp_branches": 1
+    },
+    {
+      "exponent": 12,
+      "direction": 1,
+      "radius": "187500000001/1000000000000",
+      "exact": true,
+      "lp": true,
+      "float_nine": true,
+      "lp_scaled_cap_excess": 0.0,
+      "lp_branches": 1
+    },
+    {
+      "exponent": 20,
+      "direction": -1,
+      "radius": "18749999999999999999/100000000000000000000",
+      "exact": false,
+      "lp": true,
+      "float_nine": true,
+      "lp_scaled_cap_excess": 0.0,
+      "lp_branches": 1
+    },
+    {
+      "exponent": 20,
+      "direction": 1,
+      "radius": "18750000000000000001/100000000000000000000",
+      "exact": true,
+      "lp": true,
+      "float_nine": true,
+      "lp_scaled_cap_excess": 0.0,
+      "lp_branches": 1
+    },
+    {
+      "exponent": 50,
+      "direction": -1,
+      "radius": "18749999999999999999999999999999999999999999999999/100000000000000000000000000000000000000000000000000",
+      "exact": false,
+      "lp": true,
+      "float_nine": true,
+      "lp_scaled_cap_excess": 0.0,
+      "lp_branches": 1
+    },
+    {
+      "exponent": 50,
+      "direction": 1,
+      "radius": "18750000000000000000000000000000000000000000000001/100000000000000000000000000000000000000000000000000",
+      "exact": true,
+      "lp": true,
+      "float_nine": true,
+      "lp_scaled_cap_excess": 0.0,
+      "lp_branches": 1
+    }
+  ],
+  "lp_stress_disagreements": 4,
+  "float_nine_stress_disagreements": 4,
+  "bound_audit": {
+    "exact_upper_bound_cases": 4096,
+    "zero_radius_cases": 256,
+    "maximum_normalized_offset": "1000000",
+    "disagreements": 0,
+    "near_attainment": [
+      {
+        "m": "23/50",
+        "box": [
+          [
+            "23/100",
+            "23/100"
+          ],
+          [
+            "-1",
+            "1"
+          ],
+          [
+            "0",
+            "0"
+          ],
+          [
+            "-23/100",
+            "-23/100"
+          ]
+        ],
+        "lower_ratio": "8096553730567051/4503599627370496",
+        "upper_ratio": "2024138432641763/1125899906842624",
+        "lower_float": 1.7977960743580492,
+        "upper_float": 1.7977960743580494
+      },
+      {
+        "m": "231/500",
+        "box": [
+          [
+            "231/1000",
+            "231/1000"
+          ],
+          [
+            "-1",
+            "1"
+          ],
+          [
+            "0",
+            "0"
+          ],
+          [
+            "-231/1000",
+            "-231/1000"
+          ]
+        ],
+        "lower_ratio": "4052289554027045/2251799813685248",
+        "upper_ratio": "8104579108054091/4503599627370496",
+        "lower_float": 1.799578066131533,
+        "upper_float": 1.7995780661315333
+      },
+      {
+        "m": "289/625",
+        "box": [
+          [
+            "289/1250",
+            "289/1250"
+          ],
+          [
+            "-1",
+            "1"
+          ],
+          [
+            "0",
+            "0"
+          ],
+          [
+            "-289/1250",
+            "-289/1250"
+          ]
+        ],
+        "lower_ratio": "31664759679415/17592186044416",
+        "upper_ratio": "8106178477930241/4503599627370496",
+        "lower_float": 1.7999331975838118,
+        "upper_float": 1.799933197583812
+      },
+      {
+        "m": "18499/40000",
+        "box": [
+          [
+            "18499/80000",
+            "18499/80000"
+          ],
+          [
+            "-1",
+            "1"
+          ],
+          [
+            "0",
+            "0"
+          ],
+          [
+            "-18499/80000",
+            "-18499/80000"
+          ]
+        ],
+        "lower_ratio": "8106478148400519/4503599627370496",
+        "upper_ratio": "1013309768550065/562949953421312",
+        "lower_float": 1.7999997377949926,
+        "upper_float": 1.7999997377949928
+      },
+      {
+        "m": "46247529/100000000",
+        "box": [
+          [
+            "46247529/200000000",
+            "46247529/200000000"
+          ],
+          [
+            "-1",
+            "1"
+          ],
+          [
+            "0",
+            "0"
+          ],
+          [
+            "-46247529/200000000",
+            "-46247529/200000000"
+          ]
+        ],
+        "lower_ratio": "4053239653498413/2251799813685248",
+        "upper_ratio": "8106479306996827/4503599627370496",
+        "lower_float": 1.7999999950550518,
+        "upper_float": 1.799999995055052
+      },
+      {
+        "m": "924950591/2000000000",
+        "box": [
+          [
+            "924950591/4000000000",
+            "924950591/4000000000"
+          ],
+          [
+            "-1",
+            "1"
+          ],
+          [
+            "0",
+            "0"
+          ],
+          [
+            "-924950591/4000000000",
+            "-924950591/4000000000"
+          ]
+        ],
+        "lower_ratio": "4053239664485097/2251799813685248",
+        "upper_ratio": "8106479328970195/4503599627370496",
+        "lower_float": 1.7999999999341196,
+        "upper_float": 1.7999999999341199
+      },
+      {
+        "m": "231237647787/500000000000",
+        "box": [
+          [
+            "231237647787/1000000000000",
+            "231237647787/1000000000000"
+          ],
+          [
+            "-1",
+            "1"
+          ],
+          [
+            "0",
+            "0"
+          ],
+          [
+            "-231237647787/1000000000000",
+            "-231237647787/1000000000000"
+          ]
+        ],
+        "lower_ratio": "2026619832316459/1125899906842624",
+        "upper_ratio": "8106479329265837/4503599627370496",
+        "lower_float": 1.7999999999997653,
+        "upper_float": 1.7999999999997656
+      }
+    ]
+  },
+  "limits": "Constructed rational decision problems; not independent physical experiments. Timing is environment dependent. Float comparisons use stated tolerance; exact certificate is mathematical, not a statistical result."
+}

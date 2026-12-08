@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "exact_symbolic_constants_and_three_column_determinants": true,
+  "rational_center": "231237647787/500000000000",
+  "test_ratio": "179999999/100000000",
+  "counts": {
+    "predicted_equal": 120,
+    "predicted_strict": 720,
+    "scale_translation": 210,
+    "improved_bracket": 105
+  },
+  "scope": "Finite approaches to the irrational equality locus; not exact evaluation of irrational endpoints. Proof in manuscript."
+}

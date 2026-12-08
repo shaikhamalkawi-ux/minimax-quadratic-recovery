@@ -2,6 +2,11 @@
 
 Neclos research companion: analytical recovery bounds, numerical verification, public data, and an interactive common-box demonstration.
 
+
+## General-interval sharp bounds
+
+The additional `general_interval_bounds/` directory contains the proved sharp general-interval bounds, exact-bracket wrapper and complete benchmark replay. The earlier statement that the single-state general-interval sharp ratio is not supplied describes the historical R123 module only; R124 proves 9/5 and its full equality criterion. The general mixed-to-free sharp ratio is 4/3; an arbitrary-box mixed-radius formula is still not supplied. See `general_interval_bounds/README.md`. The earlier public R123 snapshot remains available at commit `690629dfbea1dec66674896fcb46a80c711af769`. The browser model is unchanged.
+
 ## Interactive demonstration
 
 **[Launch the interactive web application](https://shaikhamalkawi-ux.github.io/minimax-quadratic-recovery/).** The HTML + JavaScript interface runs entirely in the browser, without server-side computation, an account, a database, external JavaScript libraries or user-data upload. Python is reserved for scientific reproduction and verification. The application links back to the [public repository](https://github.com/shaikhamalkawi-ux/minimax-quadratic-recovery). For offline use, download and open [`docs/index.html`](docs/index.html) in a browser.
