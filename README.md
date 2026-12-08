@@ -80,3 +80,8 @@ For citations, use the manuscript title and the original data DOIs in the proven
 ## Equal-width exact recovery (R125)
 
 See [equal_width](equal_width/README.md) for the closed-form radius, exact attaining-state certificate, conditional CIEMAT replay, source attribution and verification. The existing browser demonstration retains the two-exact-reading model.
+
+
+## R125 practical Excel interface
+
+[Open the Excel-enabled browser tool](https://shaikhamalkawi-ux.github.io/minimax-quadratic-recovery/excel.html). The new standalone page contains a populated .xlsx example download, batch import, exact feasibility decisions, result .xlsx export, and exact certificate JSON. The original two-exact-reading app remains available. Data are processed locally; use the Inputs template, not arbitrary spreadsheets. CIEMAT example excerpts are attributed in the workbook to Degn et al., Zenodo 22079956 V1, CC BY 4.0; the tolerances are illustrative. Bounds are user assumptions, not verified physical limits. General unequal intervals give a decision and bracket, not an exact state witness. No new software reuse licence is granted.
