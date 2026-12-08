@@ -1,0 +1,74 @@
+{
+  "real_quartets_exact_formula_vs_generic_bracket": 1300,
+  "real_quartets_exact_threshold_checks": 2600,
+  "synthetic_equal_width_boxes": 4096,
+  "synthetic_checks": 20480,
+  "synthetic_equality_count": 64,
+  "synthetic_zero_premium_count": 2083,
+  "max_synthetic_ratio": "3/2",
+  "scale_translation_permutation_cases": 64,
+  "invalid_inputs_rejected": 4,
+  "all": {
+    "n": 1300,
+    "median_ratio": 1.4766181468337924,
+    "max_ratio": 1.5,
+    "median_center_cap_reduction_pct": 26.110110224611574,
+    "min_center_cap_reduction_pct": 17.474137214798688,
+    "max_center_cap_reduction_pct": 45.87866644486852,
+    "median_center_cap_saving_K2": 9.522312457574351,
+    "max_center_cap_saving_K2": 39.0625
+  },
+  "primary": {
+    "n": 880,
+    "median_ratio": 1.4831910797652856,
+    "max_ratio": 1.5,
+    "median_center_cap_reduction_pct": 25.832644558518744,
+    "min_center_cap_reduction_pct": 25.0,
+    "max_center_cap_reduction_pct": 33.53705727460012,
+    "median_center_cap_saving_K2": 8.583782884229493,
+    "max_center_cap_saving_K2": 16.658820538690506
+  },
+  "per_profile": {
+    "150_oct_25": {
+      "n": 325,
+      "median_ratio": 1.4819349691702204,
+      "max_ratio": 1.5,
+      "median_center_cap_reduction_pct": 25.8972588116558,
+      "min_center_cap_reduction_pct": 25.0,
+      "max_center_cap_reduction_pct": 45.87866644486852,
+      "median_center_cap_saving_K2": 8.141025,
+      "max_center_cap_saving_K2": 27.2724875
+    },
+    "400_dec_25": {
+      "n": 325,
+      "median_ratio": 1.4730635659194333,
+      "max_ratio": 1.5,
+      "median_center_cap_reduction_pct": 26.01014857803955,
+      "min_center_cap_reduction_pct": 20.07563987167265,
+      "max_center_cap_reduction_pct": 43.862979522037136,
+      "median_center_cap_saving_K2": 10.57386160672155,
+      "max_center_cap_saving_K2": 39.0625
+    },
+    "300_dec_25": {
+      "n": 325,
+      "median_ratio": 1.4783866013601927,
+      "max_ratio": 1.4987641578149427,
+      "median_center_cap_reduction_pct": 25.837733801222733,
+      "min_center_cap_reduction_pct": 17.474137214798688,
+      "max_center_cap_reduction_pct": 43.92255820805785,
+      "median_center_cap_saving_K2": 9.027232057391,
+      "max_center_cap_saving_K2": 33.64
+    },
+    "150_jan_26": {
+      "n": 325,
+      "median_ratio": 1.4687822606301912,
+      "max_ratio": 1.5,
+      "median_center_cap_reduction_pct": 26.493174061433468,
+      "min_center_cap_reduction_pct": 25.0,
+      "max_center_cap_reduction_pct": 45.44098928262673,
+      "median_center_cap_saving_K2": 8.418313201100434,
+      "max_center_cap_saving_K2": 29.064049999999988
+    }
+  },
+  "proof_status": "Analytic candidate; tests support implementation, not proof or global novelty. No physical truth validation."
+}

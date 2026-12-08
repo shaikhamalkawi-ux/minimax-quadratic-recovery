@@ -76,3 +76,7 @@ The [conduction companion](conduction/README.md) includes the synthetic OpenMode
 
 For citations, use the manuscript title and the original data DOIs in the provenance file. No article DOI, journal acceptance or worldwide publication priority is claimed.
 
+
+## Equal-width exact recovery (R125)
+
+See [equal_width](equal_width/README.md) for the closed-form radius, exact attaining-state certificate, conditional CIEMAT replay, source attribution and verification. The existing browser demonstration retains the two-exact-reading model.

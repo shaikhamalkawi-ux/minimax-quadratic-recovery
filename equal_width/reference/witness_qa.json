@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "source_cases": 1300,
+  "fresh_synthetic_cases": 2048,
+  "permutation_cases": 120,
+  "total_exact_witnesses_checked": 3468,
+  "source_frozen_radius_agreement": 1300,
+  "synthetic_zero_premium": 1725,
+  "synthetic_anchor_counts": {
+    "1": 641,
+    "2": 428,
+    "0": 666,
+    "3": 313
+  },
+  "exact_at_and_below_threshold_oracle_checks": 6936,
+  "invalid_cases_rejected": 5,
+  "scope": "Exact symbolic feasibility and cap checks, not independent true-temperature accuracy or human peer review."
+}
