@@ -85,3 +85,7 @@ See [equal_width](equal_width/README.md) for the closed-form radius, exact attai
 ## R125 practical Excel interface
 
 [Open the Excel-enabled browser tool](https://shaikhamalkawi-ux.github.io/minimax-quadratic-recovery/excel.html). The new standalone page contains a populated .xlsx example download, batch import, exact feasibility decisions, result .xlsx export, and exact certificate JSON. The original two-exact-reading app remains available. Data are processed locally; use the Inputs template, not arbitrary spreadsheets. CIEMAT example excerpts are attributed in the workbook to Degn et al., Zenodo 22079956 V1, CC BY 4.0; the tolerances are illustrative. Bounds are user assumptions, not verified physical limits. General unequal intervals give a decision and bracket, not an exact state witness. No new software reuse licence is granted.
+
+### Original-input replay
+
+After analysis, use **Download original input (.xlsx)** to save the original uploaded workbook byte-for-byte, including invalid cells. For a repeat analysis, upload that workbook rather than the results report, which can exceed the 10 MiB (10,485,760-byte) input limit. The 5,000-row limit is unchanged. The exact calculation engine and Excel parser/writer are unchanged. Local Chromium regression testing passed 18 checks, including a byte-exact 5,000-row synthetic replay; this is not an independent hosted-site, human-user or field validation.
