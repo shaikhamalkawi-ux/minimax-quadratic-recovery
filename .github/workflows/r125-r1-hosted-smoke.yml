@@ -1,0 +1,76 @@
+name: R125 R1 hosted smoke (one-time QA)
+on:
+  push:
+    branches: [qa/r125-r1-hosted-smoke-20261210]
+    paths: ['.github/workflows/r125-r1-hosted-smoke.yml']
+permissions:
+  contents: read
+jobs:
+  hosted-smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Install browser test dependency
+        run: python3 -m pip install --disable-pip-version-check playwright==1.56.0
+      - name: Test actual public URL and exported demo bytes
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json, hashlib, pathlib, tempfile, shutil, collections, zipfile
+          from playwright.sync_api import sync_playwright
+          url = 'https://shaikhamalkawi-ux.github.io/minimax-quadratic-recovery/excel.html'
+          sha = lambda b: hashlib.sha256(b).hexdigest()
+          q = {'url':url,'scope':'Automated hosted public-site smoke; not human or physical validation','checks':[],'errors':[]}
+          def ck(n,v):
+              q['checks'].append({'name':n,'pass':bool(v)})
+              print(n, 'PASS' if v else 'FAIL',flush=True)
+              assert v,n
+          try:
+              with tempfile.TemporaryDirectory() as d, sync_playwright() as p:
+                  chrome = shutil.which('google-chrome') or shutil.which('chromium')
+                  assert chrome, 'No Chrome/Chromium available on runner'
+                  b = p.chromium.launch(executable_path=chrome,args=['--no-sandbox'])
+                  q['browser']=b.version
+                  page=b.new_page(accept_downloads=True,viewport={'width':1100,'height':900})
+                  page.set_default_timeout(30000)
+                  requests=[]
+                  page.on('request',lambda r:requests.append((r.method,r.url)))
+                  page.on('pageerror',lambda e:q['errors'].append(str(e)))
+                  response=page.goto(url,wait_until='load')
+                  q['http_status']=response.status
+                  q['html_sha256']=sha(response.body())
+                  ck('HTTP 200',response.status==200)
+                  ck('Exact R1 HTML',q['html_sha256']=='a850f3a8112bcb7536ad7b6e64e1bf0725de9680ad7cfdaba6ae9c2b33833623')
+                  def save(key,name):
+                      with page.expect_download() as dl: page.locator('#batch-'+key).click()
+                      f=pathlib.Path(d)/name
+                      dl.value.save_as(f)
+                      return f
+                  f=save('example','R125_Excel_Example.xlsx')
+                  ck('Sample exact',sha(f.read_bytes())=='392b0bb0ebef55d566996ab37ee5487aff2e7761115dadfc49ca9a5697047d71')
+                  requests.clear()
+                  page.locator('#batch-file').set_input_files(str(f))
+                  page.locator('#batch-run').click()
+                  page.wait_for_function("!document.getElementById('batch-original').disabled")
+                  j=json.loads(save('json','cert.json').read_text())
+                  rows=j['rows']
+                  q['counts']=dict(collections.Counter(x['status'] for x in rows))
+                  q['rows_sha256']=sha(json.dumps(rows,sort_keys=True,separators=(',',':'),ensure_ascii=True).encode())
+                  ck('11 decisions',q['counts']=={'ACHIEVABLE':8,'NOT ACHIEVABLE':3})
+                  ck('Exact certificate rows',q['rows_sha256']=='94c69b0a638b0104af273a7036cb2984ba31fa66475b96c983c80a66cb548ddd')
+                  out=save('xlsx','out.xlsx')
+                  ck('Workbook CRC',zipfile.ZipFile(out).testzip() is None)
+                  ck('Workbook exact',sha(out.read_bytes())=='40ee9b207c5aa5ea7344bbc9a72b7f72dbf4c4063551840cb02d2a7a339ec17c')
+                  ck('Original input byte exact',save('original','original.xlsx').read_bytes()==f.read_bytes())
+                  q['analysis_requests']=[x for x in requests if x[1].startswith(('http://','https://'))]
+                  ck('No HTTP requests during selected-file analysis/export',not q['analysis_requests'])
+                  ck('No browser exceptions',not q['errors'])
+                  b.close()
+              q['result']='PASS'
+          except Exception as e:
+              q['result']='FAIL'
+              q['failure']=str(e)
+              raise
+          finally:
+              print('FINAL_QA '+json.dumps(q,ensure_ascii=True),flush=True)
+          PY
